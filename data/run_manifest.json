@@ -1,0 +1,278 @@
+{
+  "labels_v1": {
+    "file": "ops/relabel/labels_v1.csv",
+    "n": 468,
+    "frozen_at": "2026-10-29T01:35:51+07:00",
+    "sha256": "e3ada57511c5a416f8c8b0a1d133e6688625012b4ceb589b875a0af5b5aa72cb"
+  },
+  "worklist": {
+    "built_at": "2026-10-29T01:35:53+07:00",
+    "seed_worklist": 20261029,
+    "seed_p4": 20261030,
+    "n_in_scope": 466,
+    "n_missing_excerpt": 2,
+    "pilot_n": 10,
+    "p4_n": 50,
+    "sha256": {
+      "worklist.csv": "4201dfa16741f0a7402ef67650a91e611b572ae753881c1c70afdb7241ead8a7",
+      "pilot_list.csv": "a115d3b569546c184d957333c3a6f5896c32f60b06154d65a85ac6567724ef3a",
+      "p4_sample.csv": "b5ca44587e97ceed791ce1df1f09e59047eb873d50cafbdac31cce0ea5dbbee9"
+    }
+  },
+  "pilot": {
+    "p1": {
+      "started_at": "2026-10-29T01:43:44+07:00",
+      "model_id": "claude-opus-5-5",
+      "agent_model": "opus",
+      "prompt_sha256": {
+        "p1_open_coding.md": "a5779d1b788e66b866d109523ecab22448901ecc31921e33863c67a2c3c91db7",
+        "schema_p1.json": "c679370e537ebd44ac3b3ca06900afb6603040ceafad8eda5ec1261d2bc4751b",
+        "RUNBOOK.md": "d3721d4fc7f4501e0d5f1635812bcbd9171575a1137628380a4e881da9a733d9"
+      },
+      "scripts_sha256_16": {
+        "relabel_boilerplate.py": "b4c763ac56c541e9",
+        "relabel_checks.py": "3ea72a1ef239a7fc",
+        "relabel_codebook_check.py": "08e4a1a21596f199",
+        "relabel_common.py": "b2a5f665893c3e44",
+        "relabel_freeze.py": "59045042e4627008",
+        "relabel_merge.py": "f509e35488aee69c",
+        "relabel_pool.py": "d210f1cea9894040",
+        "relabel_validate.py": "5f24f95865d8ade2",
+        "relabel_worklist.py": "d3cb538e3eeea333"
+      },
+      "n_ids": 10,
+      "last_validated_at": "2026-10-29T01:45:56+07:00",
+      "n_valid": 10,
+      "n_flagged": 0,
+      "completed_at": "2026-10-29T01:45:56+07:00"
+    },
+    "p2": {
+      "pool": {
+        "built_at": "2026-10-29T01:45:57+07:00",
+        "n_theses": 10,
+        "sha256": "0cb0be3d31ea5dd624b48c9c6a80ab3e0846be236f3826c53a2d53361af958d3"
+      },
+      "codebook": {
+        "locked_at": "2026-10-29T01:47:23+07:00",
+        "sha256": "b37a46e72f35adebd0cc0de0d14af83e10d0cdc93af72170586cb116baba8256",
+        "files": {
+          "topics.md": "a3ae447730484aea6d8dddac1c522789a5b7121c72606c44329440dc87472455",
+          "methods.md": "cf2b52d813563b051e0771acdeb9c5d5cddde5b1a293909a17a4b7bc22fcf27e",
+          "raw_to_canonical.csv": "16cd96fc950a87f0e81135a96fba6b5163781c689ddee77842b9456ba0fd9471"
+        }
+      }
+    },
+    "p3r": {
+      "started_at": "2026-10-29T01:46:30+07:00",
+      "model_id": "claude-opus-5-5",
+      "agent_model": "opus",
+      "prompt_sha256": {
+        "p3r_rewrite.md": "48691dbe4af6dcbc37c924bbc7100cb9b42deb573e1dc698d077dbf02e749a11",
+        "schema_p3r.json": "36051169e2948f81d76ad94305871e1ea6bc96efaafe08ec0a899408bfc75219",
+        "RUNBOOK.md": "d3721d4fc7f4501e0d5f1635812bcbd9171575a1137628380a4e881da9a733d9"
+      },
+      "scripts_sha256_16": {
+        "relabel_boilerplate.py": "b4c763ac56c541e9",
+        "relabel_checks.py": "3ea72a1ef239a7fc",
+        "relabel_codebook_check.py": "08e4a1a21596f199",
+        "relabel_common.py": "b2a5f665893c3e44",
+        "relabel_freeze.py": "59045042e4627008",
+        "relabel_merge.py": "f509e35488aee69c",
+        "relabel_pool.py": "d210f1cea9894040",
+        "relabel_validate.py": "5f24f95865d8ade2",
+        "relabel_worklist.py": "d3cb538e3eeea333"
+      },
+      "n_ids": 6,
+      "last_validated_at": "2026-10-29T01:48:28+07:00",
+      "n_valid": 6,
+      "n_flagged": 0,
+      "completed_at": "2026-10-29T01:48:28+07:00"
+    },
+    "p3": {
+      "started_at": "2026-10-29T01:47:25+07:00",
+      "model_id": "claude-opus-5-5",
+      "agent_model": "opus",
+      "prompt_sha256": {
+        "p3_assignment.md": "6291f3a836dbb12bc260d630ae2610a517a42cdc1d55dc7bd9fda2f00ef55ae1",
+        "schema_p3.json": "21f4e5adbbcc14f8204014e5b8dc811ddd420f265a48091b9911c328ca1ba273",
+        "RUNBOOK.md": "d3721d4fc7f4501e0d5f1635812bcbd9171575a1137628380a4e881da9a733d9"
+      },
+      "scripts_sha256_16": {
+        "relabel_boilerplate.py": "b4c763ac56c541e9",
+        "relabel_checks.py": "3ea72a1ef239a7fc",
+        "relabel_codebook_check.py": "08e4a1a21596f199",
+        "relabel_common.py": "b2a5f665893c3e44",
+        "relabel_freeze.py": "59045042e4627008",
+        "relabel_merge.py": "f509e35488aee69c",
+        "relabel_pool.py": "d210f1cea9894040",
+        "relabel_validate.py": "5f24f95865d8ade2",
+        "relabel_worklist.py": "d3cb538e3eeea333"
+      },
+      "n_ids": 10,
+      "codebook_sha256": "b37a46e72f35adebd0cc0de0d14af83e10d0cdc93af72170586cb116baba8256",
+      "last_validated_at": "2026-10-29T01:49:24+07:00",
+      "n_valid": 10,
+      "n_flagged": 0,
+      "completed_at": "2026-10-29T01:49:24+07:00"
+    }
+  },
+  "phases": {
+    "p1": {
+      "started_at": "2026-10-29T15:26:19+07:00",
+      "model_id": "gpt-5.6-sol",
+      "agent_model": "opus",
+      "prompt_sha256": {
+        "codex/p1_open_coding.md": "31a7e3f1c8e4829da62f1a28b23d46786fdba79f25a9d57c14a211e4b0116310",
+        "codex/schema_p1.json": "44341ca1dd98744baa5179517064fb581a6b666d69637bd5be78938c91e789b7",
+        "relabel_codex_run.py": "fa8fe6d4afbfca5b337e3dc82ac4e2f0256befa300fbc15297637ddef79cbbb5"
+      },
+      "scripts_sha256_16": {
+        "relabel_agents.py": "703e89724e26e54d",
+        "relabel_boilerplate.py": "b4c763ac56c541e9",
+        "relabel_checks.py": "3ea72a1ef239a7fc",
+        "relabel_codebook_check.py": "08e4a1a21596f199",
+        "relabel_codex_run.py": "fa8fe6d4afbfca5b",
+        "relabel_common.py": "82de6d5a63cddddd",
+        "relabel_freeze.py": "59045042e4627008",
+        "relabel_merge.py": "f509e35488aee69c",
+        "relabel_model_test.py": "a6dafc6b00411e02",
+        "relabel_pool.py": "d210f1cea9894040",
+        "relabel_validate.py": "5f24f95865d8ade2",
+        "relabel_worklist.py": "d3cb538e3eeea333"
+      },
+      "n_ids": 466,
+      "last_validated_at": "2026-10-29T18:30:43+07:00",
+      "n_valid": 466,
+      "n_flagged": 0,
+      "engine": "codex",
+      "codex_cli": "codex-cli 0.144.4",
+      "codex_effort": "medium",
+      "codex_parallel": 4,
+      "completed_at": "2026-10-29T18:30:43+07:00"
+    },
+    "p2": {
+      "at": "2026-10-29T22:48:59+07:00",
+      "engine": "codex",
+      "codex_cli": "codex-cli 0.144.4",
+      "model_id": "gpt-5.6-sol",
+      "codex_effort": "medium",
+      "n_theses": 466,
+      "prompt_sha256": {
+        "codex/p2_codebook_clustering.md": "fdc848ce183fd69cc4b04d36831e20af68388b55cb243bde12e41defa9563299",
+        "codex/None": "",
+        "relabel_codex_run.py": "46d47772b8870441f2e2e441b7105fdd56b7d04af275c0563dd6fee443ba0612",
+        "codex/schema_p2.json": "77743105d83d639acb0a7fcab2c68c1659cc1dae225538f28e0979168e3810a6"
+      },
+      "codebook": {
+        "locked_at": "2026-10-29T23:42:00+07:00",
+        "sha256": "e84246235ecf73d68fb61e69b1312c6537e9842b92d9cfe38e507333a13ac11d",
+        "files": {
+          "topics.md": "53833edd0b4a30255a946987bdc8e893d806d1a178d95aea28565340fa7d19e0",
+          "methods.md": "3e3e6e4490152f022254c0dd71c858d9dc07894f8a16974af193eac7d41839cb",
+          "raw_to_canonical.csv": "9c48cf1d3be79088dc471d2e3dc92a416959648730b607ae3d12f35c03042606"
+        }
+      }
+    },
+    "p3": {
+      "started_at": "2026-10-29T23:42:10+07:00",
+      "model_id": "gpt-5.6-sol",
+      "agent_model": "opus",
+      "prompt_sha256": {
+        "codex/p3_assignment.md": "a6d9db6b3e96642a4e5db5c0dd87ce9406046ff3076a645121dd6829c7244766",
+        "codex/schema_p3.json": "24a262aa15c69be2529465cd64162ff0fe4764157ce79604cacfa402852e574b",
+        "relabel_codex_run.py": "b85c3365642d9dfe6c1e8e4cb86920396f89c04d989938808e6bd5811c4ed6d5"
+      },
+      "scripts_sha256_16": {
+        "relabel_agents.py": "703e89724e26e54d",
+        "relabel_boilerplate.py": "b4c763ac56c541e9",
+        "relabel_checks.py": "3ea72a1ef239a7fc",
+        "relabel_codebook_check.py": "08e4a1a21596f199",
+        "relabel_codex_run.py": "b85c3365642d9dfe",
+        "relabel_common.py": "82de6d5a63cddddd",
+        "relabel_finish.py": "3a7bc8aeeac04643",
+        "relabel_freeze.py": "59045042e4627008",
+        "relabel_merge.py": "f509e35488aee69c",
+        "relabel_model_test.py": "a6dafc6b00411e02",
+        "relabel_pool.py": "d210f1cea9894040",
+        "relabel_validate.py": "5f24f95865d8ade2",
+        "relabel_worklist.py": "d3cb538e3eeea333"
+      },
+      "n_ids": 468,
+      "codebook_sha256": "e84246235ecf73d68fb61e69b1312c6537e9842b92d9cfe38e507333a13ac11d",
+      "last_validated_at": "2026-10-30T19:02:10+07:00",
+      "n_valid": 468,
+      "n_flagged": 0,
+      "engine": "codex",
+      "codex_cli": "codex-cli 0.144.4",
+      "codex_effort": "medium",
+      "codex_parallel": 4,
+      "completed_at": "2026-10-30T13:46:20+07:00"
+    },
+    "p4": {
+      "started_at": "2026-10-30T14:43:25+07:00",
+      "model_id": "gpt-5.6-sol",
+      "agent_model": "opus",
+      "prompt_sha256": {
+        "codex/p3_assignment.md": "a6d9db6b3e96642a4e5db5c0dd87ce9406046ff3076a645121dd6829c7244766",
+        "codex/schema_p3.json": "24a262aa15c69be2529465cd64162ff0fe4764157ce79604cacfa402852e574b",
+        "relabel_codex_run.py": "b85c3365642d9dfe6c1e8e4cb86920396f89c04d989938808e6bd5811c4ed6d5"
+      },
+      "scripts_sha256_16": {
+        "relabel_agents.py": "703e89724e26e54d",
+        "relabel_boilerplate.py": "b4c763ac56c541e9",
+        "relabel_checks.py": "3ea72a1ef239a7fc",
+        "relabel_codebook_check.py": "08e4a1a21596f199",
+        "relabel_codex_run.py": "b85c3365642d9dfe",
+        "relabel_common.py": "82de6d5a63cddddd",
+        "relabel_finish.py": "5a0c55d2e9712c99",
+        "relabel_freeze.py": "59045042e4627008",
+        "relabel_merge.py": "f509e35488aee69c",
+        "relabel_model_test.py": "a6dafc6b00411e02",
+        "relabel_pool.py": "d210f1cea9894040",
+        "relabel_validate.py": "5f24f95865d8ade2",
+        "relabel_worklist.py": "d3cb538e3eeea333"
+      },
+      "n_ids": 50,
+      "codebook_sha256": "e84246235ecf73d68fb61e69b1312c6537e9842b92d9cfe38e507333a13ac11d",
+      "last_validated_at": "2026-10-30T19:09:54+07:00",
+      "n_valid": 50,
+      "n_flagged": 0,
+      "engine": "codex",
+      "codex_cli": "codex-cli 0.144.4",
+      "codex_effort": "medium",
+      "codex_parallel": 4,
+      "completed_at": "2026-10-30T14:47:53+07:00"
+    }
+  },
+  "superseded": {
+    "p1_general_purpose_2026-10-29": {
+      "reason": "worker changed from the general-purpose subagent (~68k tokens/thesis) to the lean relabel-p1 agent (Read+Write only, prompt as system prompt); identical prompt text. All p1 outputs redone with the lean agent so every thesis follows one procedure.",
+      "moved_to": "ops/relabel/superseded/p1_general_purpose_2026-10-29",
+      "record": {
+        "started_at": "2026-10-29T15:12:37+07:00",
+        "model_id": "claude-opus-5-5",
+        "agent_model": "opus",
+        "prompt_sha256": {
+          "p1_open_coding.md": "a5779d1b788e66b866d109523ecab22448901ecc31921e33863c67a2c3c91db7",
+          "schema_p1.json": "c679370e537ebd44ac3b3ca06900afb6603040ceafad8eda5ec1261d2bc4751b",
+          "RUNBOOK.md": "d3721d4fc7f4501e0d5f1635812bcbd9171575a1137628380a4e881da9a733d9"
+        },
+        "scripts_sha256_16": {
+          "relabel_boilerplate.py": "b4c763ac56c541e9",
+          "relabel_checks.py": "3ea72a1ef239a7fc",
+          "relabel_codebook_check.py": "08e4a1a21596f199",
+          "relabel_common.py": "b2a5f665893c3e44",
+          "relabel_freeze.py": "59045042e4627008",
+          "relabel_merge.py": "f509e35488aee69c",
+          "relabel_pool.py": "d210f1cea9894040",
+          "relabel_validate.py": "5f24f95865d8ade2",
+          "relabel_worklist.py": "d3cb538e3eeea333"
+        },
+        "n_ids": 466,
+        "last_validated_at": "2026-10-29T15:21:27+07:00",
+        "n_valid": 68,
+        "n_flagged": 1
+      }
+    }
+  }
+}

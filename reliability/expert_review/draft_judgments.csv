@@ -1,0 +1,327 @@
+part,id,dim_or_sheet,label_or_slug,draft_triz_applicable,draft_principles,draft_verdict,draft_error_type,draft_codebook_decision,codebook_n_theses
+A,t1257,,,yes,1 15,,,,
+A,t1376,,,yes,5,,,,
+A,t1378,,,no,,,,,
+A,t1329,,,yes,22,,,,
+A,t1437,,,no,,,,,
+A,t1343,,,yes,2 32,,,,
+A,t1205,,,no,,,,,
+A,t1126,,,yes,5,,,,
+A,t1217,,,no,,,,,
+A,t1264,,,yes,11 28,,,,
+A,t1455,,,yes,15 25,,,,
+A,t1256,,,no,,,,,
+A,t1502,,,no,,,,,
+A,t1265,,,yes,5,,,,
+A,t1300,,,no,,,,,
+A,t1298,,,yes,23,,,,
+A,t1333,,,no,,,,,
+A,t1354,,,yes,6,,,,
+A,t1307,,,yes,22,,,,
+A,t1471,,,no,,,,,
+A,t1179,,,yes,11 23,,,,
+A,t1543,,,yes,28,,,,
+A,t1161,,,no,,,,,
+A,t1272,,,no,,,,,
+A,t1393,,,yes,5 23,,,,
+A,t1266,,,yes,26,,,,
+A,t1220,,,yes,26,,,,
+A,t1500,,,yes,5,,,,
+A,t1202,,,yes,15,,,,
+A,t1222,,,yes,31 40,,,,
+A,t1211,,,no,,,,,
+A,t1194,,,yes,15,,,,
+A,t1406,,,yes,26,,,,
+A,t1356,,,yes,23,,,,
+A,t1544,,,yes,24,,,,
+A,t1512,,,yes,5,,,,
+A,t1176,,,yes,23,,,,
+A,t1503,,,yes,5 15 18,,,,
+A,t1315,,,yes,26,,,,
+A,t1424,,,yes,7 15,,,,
+B,t1257,topic,Metals and Surface Engineering,,,correct,,,
+B,t1257,topic,Engineering and Technical Education,,,correct,,,
+B,t1257,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1257,method,Mechanical Property Testing,,,correct,,,
+B,t1257,method,Thermal Processing and Cooling,,,correct,,,
+B,t1257,method,Sensing and Data Acquisition,,,correct,,,
+BM,t1257,,,,,,,,
+B,t1376,topic,Manufacturing Productivity and Quality,,,incorrect,exclusion applies,,
+B,t1376,topic,Industrial Automation and Handling,,,correct,,,
+B,t1376,method,PLC and Ladder Control,,,correct,,,
+B,t1376,method,Sensing and Data Acquisition,,,correct,,,
+B,t1376,method,Material-Handling and Processing Machinery,,,correct,,,
+B,t1376,method,Pneumatic and Hydraulic Actuation,,,correct,,,
+BM,t1376,,,,,,,,
+B,t1378,topic,Metals and Surface Engineering,,,correct,,,
+B,t1378,method,Material and Chemical Characterization,,,correct,,,
+BM,t1378,,,,,,,,
+B,t1329,topic,Concrete and Masonry Materials,,,correct,,,
+B,t1329,topic,Waste Recycling and Valorization,,,correct,,,
+B,t1329,method,Cementitious Material Processing,,,correct,,,
+B,t1329,method,Mechanical Property Testing,,,correct,,,
+BM,t1329,,,,,,,,
+B,t1437,topic,"Transport, Transit, and Logistics",,,correct,,,
+B,t1437,method,Database and Web Systems,,,correct,,,
+B,t1437,method,Authentication and Access Control,,,correct,,,
+B,t1437,method,Survey and User Evaluation,,,correct,,,
+B,t1437,method,Process Improvement and Work Study,,,correct,,,
+BM,t1437,,,,,,,,
+B,t1343,topic,Pollution and Exposure Control,,,correct,,,
+B,t1343,method,Sensing and Data Acquisition,,,correct,,,
+B,t1343,method,Mechanical Design and Prototyping,,,correct,,,
+BM,t1343,,,,,,,,
+B,t1205,topic,"Welding, Joining, and Fabrication",,,correct,,,
+B,t1205,method,Welding and Joining Processes,,,correct,,,
+B,t1205,method,Mechanical Property Testing,,,correct,,,
+B,t1205,method,Material and Chemical Characterization,,,correct,,,
+BM,t1205,,,,,,,,
+B,t1126,topic,Engineering and Technical Education,,,correct,,,
+B,t1126,topic,Electric Power and Energy Systems,,,correct,,,
+B,t1126,method,Energy Generation and Storage,,,correct,,,
+B,t1126,method,Sensing and Data Acquisition,,,correct,,,
+B,t1126,method,Signals and Instrumentation,,,correct,,,
+B,t1126,method,Application and Interface Development,,,incorrect,too generic,,
+BM,t1126,,,,,,,,
+B,t1217,topic,Parking and Facility Access,,,correct,,,
+B,t1217,method,Database and Web Systems,,,correct,,,
+B,t1217,method,Survey and User Evaluation,,,correct,,,
+BM,t1217,,,,,,,,
+B,t1264,topic,Industrial Automation and Handling,,,correct,,,
+B,t1264,method,Material-Handling and Processing Machinery,,,correct,,,
+B,t1264,method,Pneumatic and Hydraulic Actuation,,,correct,,,
+B,t1264,method,Embedded Machine Automation,,,correct,,,
+BM,t1264,,,,,,,,
+B,t1455,topic,Waste Recycling and Valorization,,,correct,,,
+B,t1455,method,Material-Handling and Processing Machinery,,,correct,,,
+B,t1455,method,PLC and Ladder Control,,,correct,,,
+B,t1455,method,Sensing and Data Acquisition,,,correct,,,
+BM,t1455,,,,,,,,
+B,t1256,topic,Healthcare and Rehabilitation,,,correct,,,
+B,t1256,method,Process Improvement and Work Study,,,correct,,,
+BM,t1256,,,,,,,,
+B,t1502,topic,Academic Learning and Administration,,,correct,,,
+B,t1502,method,Database and Web Systems,,,correct,,,
+B,t1502,method,Authentication and Access Control,,,correct,,,
+B,t1502,method,Survey and User Evaluation,,,correct,,,
+BM,t1502,,,,,,,,
+B,t1265,topic,Pollution and Exposure Control,,,correct,,,
+B,t1265,topic,Electronics and Instrumentation,,,correct,,,
+B,t1265,method,Sensing and Data Acquisition,,,correct,,,
+B,t1265,method,Data Communications and Telemetry,,,correct,,,
+BM,t1265,,,,,,,,
+B,t1300,topic,"Transport, Transit, and Logistics",,,correct,,,
+B,t1300,method,Survey and User Evaluation,,,correct,,,
+BM,t1300,,,,,,,,
+B,t1298,topic,Robotics and Autonomous Systems,,,correct,,,
+B,t1298,topic,Engineering and Technical Education,,,correct,,,
+B,t1298,method,Feedback and Process Control,,,correct,,,
+B,t1298,method,Sensing and Data Acquisition,,,incorrect,exclusion applies,,
+B,t1298,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1298,method,Remote and Mobile Control,,,correct,,,
+BM,t1298,,,,,,,,
+B,t1333,topic,Manufacturing Productivity and Quality,,,correct,,,
+B,t1333,topic,Engineering and Technical Education,,,correct,,,
+B,t1333,method,"Maintenance, Reliability, and Quality",,,correct,,,
+B,t1333,method,Sensing and Data Acquisition,,,incorrect,too generic,,
+BM,t1333,,,,,,,,
+B,t1354,topic,Automotive and Vehicle Systems,,,correct,,,
+B,t1354,method,"Maintenance, Reliability, and Quality",,,correct,,,
+B,t1354,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1354,method,Mechanical Property Testing,,,correct,,,
+B,t1354,method,Pneumatic and Hydraulic Actuation,,,incorrect,evidence does not support,,
+BM,t1354,,,,,,,,
+B,t1307,topic,Industrial Equipment and Product Fabrication,,,correct,,,
+B,t1307,topic,Waste Recycling and Valorization,,,correct,,,
+B,t1307,method,Material-Handling and Processing Machinery,,,correct,,,
+BM,t1307,,,,,,,,
+B,t1471,topic,Academic Learning and Administration,,,correct,,,
+B,t1471,method,Survey and User Evaluation,,,correct,,,
+BM,t1471,,,,,,,,
+B,t1179,topic,Engineering and Technical Education,,,correct,,,
+B,t1179,topic,Electric Power and Energy Systems,,,correct,,,
+B,t1179,method,Power-Electronic Conversion,,,correct,,,
+B,t1179,method,Feedback and Process Control,,,correct,,,
+BM,t1179,,,,,,,,
+B,t1543,topic,Industrial Equipment and Product Fabrication,,,correct,,,
+B,t1543,method,Material-Handling and Processing Machinery,,,correct,,,
+B,t1543,method,Embedded Machine Automation,,,correct,,,
+B,t1543,method,Sensing and Data Acquisition,,,correct,,,
+B,t1543,method,Feedback and Process Control,,,correct,,,
+BM,t1543,,,,,,,,
+B,t1161,topic,Engineering and Technical Education,,,correct,,,
+B,t1161,method,"Maintenance, Reliability, and Quality",,,correct,,,
+BM,t1161,,,,,,,,
+B,t1272,topic,"Games, Recreation, and Sports",,,correct,,,
+B,t1272,method,Application and Interface Development,,,correct,,,
+B,t1272,method,Data Communications and Telemetry,,,correct,,,
+B,t1272,method,Survey and User Evaluation,,,correct,,,
+BM,t1272,,,,,,,,
+B,t1393,topic,Industrial Equipment and Product Fabrication,,,correct,,,
+B,t1393,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1393,method,Motor Motion and Positioning,,,correct,,,
+B,t1393,method,Feedback and Process Control,,,correct,,,
+B,t1393,method,Embedded Machine Automation,,,correct,,,
+BM,t1393,,,,,,,,
+B,t1266,topic,Household and Personal Products,,,correct,,,
+B,t1266,topic,Industrial Equipment and Product Fabrication,,,correct,,,
+B,t1266,method,Plastic Flow Simulation,,,correct,,,
+B,t1266,method,Injection Mold Design,,,correct,,,
+B,t1266,method,Injection Mold Fabrication,,,correct,,,
+B,t1266,method,Injection Molding Trials,,,correct,,,
+BM,t1266,,,,,,,,
+B,t1220,topic,Household and Personal Products,,,correct,,,
+B,t1220,topic,Industrial Equipment and Product Fabrication,,,correct,,,
+B,t1220,method,Plastic Flow Simulation,,,correct,,,
+B,t1220,method,Injection Mold Design,,,correct,,,
+B,t1220,method,Injection Mold Fabrication,,,correct,,,
+B,t1220,method,Injection Molding Trials,,,correct,,,
+BM,t1220,,,,,,,,
+B,t1500,topic,"Media, Broadcasting, and Signage",,,correct,,,
+B,t1500,method,Data Communications and Telemetry,,,correct,,,
+B,t1500,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1500,method,Survey and User Evaluation,,,correct,,,
+B,t1500,method,"Maintenance, Reliability, and Quality",,,correct,,,
+BM,t1500,,,,,,,,
+B,t1202,topic,Healthcare and Rehabilitation,,,correct,,,
+B,t1202,topic,Robotics and Autonomous Systems,,,correct,,,
+B,t1202,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1202,method,Feedback and Process Control,,,correct,,,
+B,t1202,method,Signals and Instrumentation,,,correct,,,
+BM,t1202,,,,,,,,
+B,t1222,topic,"Water, Wastewater, and Sanitation",,,correct,,,
+B,t1222,method,Environmental and Fluid Processing,,,correct,,,
+B,t1222,method,Cementitious Material Processing,,,correct,,,
+B,t1222,method,Mechanical Property Testing,,,correct,,,
+B,t1222,method,Material and Chemical Characterization,,,correct,,,
+BM,t1222,,,,,,,,
+B,t1211,topic,Metals and Surface Engineering,,,correct,,,
+B,t1211,method,Welding and Joining Processes,,,correct,,,
+B,t1211,method,Surface and Degradation Testing,,,correct,,,
+B,t1211,method,Mechanical Property Testing,,,correct,,,
+B,t1211,method,Material and Chemical Characterization,,,correct,,,
+BM,t1211,,,,,,,,
+B,t1194,topic,Engineering and Technical Education,,,correct,,,
+B,t1194,topic,Machine Tools and Maintenance,,,correct,,,
+B,t1194,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1194,method,"Machining, Cutting, and Tooling",,,correct,,,
+B,t1194,method,Motor Motion and Positioning,,,correct,,,
+BM,t1194,,,,,,,,
+B,t1406,topic,Automotive and Vehicle Systems,,,correct,,,
+B,t1406,method,Engineering Modeling and Simulation,,,correct,,,
+B,t1406,method,Mechanical Design and Prototyping,,,correct,,,
+B,t1406,method,Experimental and Statistical Analysis,,,correct,,,
+BM,t1406,,,,,,,,
+B,t1356,topic,"Agriculture, Cultivation, and Irrigation",,,correct,,,
+B,t1356,method,Feedback and Process Control,,,correct,,,
+B,t1356,method,Remote and Mobile Control,,,correct,,,
+B,t1356,method,Data Communications and Telemetry,,,correct,,,
+B,t1356,method,Environmental and Fluid Processing,,,correct,,,
+BM,t1356,,,,,,,,
+B,t1544,topic,Machine Tools and Maintenance,,,correct,,,
+B,t1544,method,"Maintenance, Reliability, and Quality",,,correct,,,
+B,t1544,method,"Machining, Cutting, and Tooling",,,correct,,,
+BM,t1544,,,,,,,,
+B,t1512,topic,Industrial Equipment and Product Fabrication,,,correct,,,
+B,t1512,method,Sheet-Metal Die Engineering,,,correct,,,
+BM,t1512,,,,,,,,
+B,t1176,topic,"Agriculture, Cultivation, and Irrigation",,,correct,,,
+B,t1176,method,Feedback and Process Control,,,correct,,,
+B,t1176,method,Environmental and Fluid Processing,,,correct,,,
+BM,t1176,,,,,,,,
+B,t1503,topic,Food Processing and Service,,,correct,,,
+B,t1503,method,Material-Handling and Processing Machinery,,,correct,,,
+B,t1503,method,Embedded Machine Automation,,,correct,,,
+B,t1503,method,Feedback and Process Control,,,correct,,,
+B,t1503,method,Thermal Processing and Cooling,,,correct,,,
+BM,t1503,,,,,,,,
+B,t1315,topic,Household and Personal Products,,,correct,,,
+B,t1315,method,Plastic Flow Simulation,,,correct,,,
+B,t1315,method,Injection Mold Design,,,correct,,,
+B,t1315,method,Injection Mold Fabrication,,,correct,,,
+B,t1315,method,Injection Molding Trials,,,correct,,,
+BM,t1315,,,,,,,,
+B,t1424,topic,Industrial Automation and Handling,,,correct,,,
+B,t1424,method,Material-Handling and Processing Machinery,,,correct,,,
+B,t1424,method,Engineering Modeling and Simulation,,,correct,,,
+B,t1424,method,Pneumatic and Hydraulic Actuation,,,correct,,,
+BM,t1424,,,,,,,,
+C,,Topics,engineering-technical-education,,,,,reword definition/rules,70 (15.0%)
+C,,Topics,industrial-equipment-production,,,,,reword definition/rules,56 (12.0%)
+C,,Topics,electric-power-energy,,,,,reword definition/rules,30 (6.4%)
+C,,Topics,household-personal-products,,,,,reword definition/rules,28 (6.0%)
+C,,Topics,electronics-instrumentation,,,,,reword definition/rules,27 (5.8%)
+C,,Topics,industrial-automation-handling,,,,,reword definition/rules,26 (5.6%)
+C,,Topics,machine-tools-maintenance,,,,,reword definition/rules,24 (5.1%)
+C,,Topics,polymers-rubber-composites,,,,,reword definition/rules,23 (4.9%)
+C,,Topics,academic-learning-administration,,,,,reword definition/rules,20 (4.3%)
+C,,Topics,food-processing-service,,,,,reword definition/rules,20 (4.3%)
+C,,Topics,robotics-autonomous-systems,,,,,reword definition/rules,20 (4.3%)
+C,,Topics,waste-recycling-valorization,,,,,reword definition/rules,19 (4.1%)
+C,,Topics,welding-joining-fabrication,,,,,rename,17 (3.6%)
+C,,Topics,packaging-containers-dispensing,,,,,reword definition/rules,17 (3.6%)
+C,,Topics,metals-surface-engineering,,,,,reword definition/rules,16 (3.4%)
+C,,Topics,wood-furniture-products,,,,,reword definition/rules,16 (3.4%)
+C,,Topics,agriculture-cultivation-irrigation,,,,,keep,15 (3.2%)
+C,,Topics,manufacturing-productivity-quality,,,,,reword definition/rules,15 (3.2%)
+C,,Topics,communications-networks,,,,,reword definition/rules,13 (2.8%)
+C,,Topics,concrete-masonry-materials,,,,,reword definition/rules,13 (2.8%)
+C,,Topics,transport-transit-logistics,,,,,reword definition/rules,12 (2.6%)
+C,,Topics,pollution-exposure-control,,,,,keep,11 (2.4%)
+C,,Topics,geotechnical-flood-engineering,,,,,keep,11 (2.4%)
+C,,Topics,automotive-vehicle-systems,,,,,reword definition/rules,11 (2.4%)
+C,,Topics,consumer-appliance-automation,,,,,reword definition/rules,10 (2.1%)
+C,,Topics,water-wastewater-sanitation,,,,,keep,9 (1.9%)
+C,,Topics,enterprise-service-information,,,,,reword definition/rules,9 (1.9%)
+C,,Topics,healthcare-rehabilitation,,,,,reword definition/rules,9 (1.9%)
+C,,Topics,structural-building-engineering,,,,,reword definition/rules,9 (1.9%)
+C,,Topics,assistive-accessible-products,,,,,reword definition/rules,8 (1.7%)
+C,,Topics,safety-security-surveillance,,,,,reword definition/rules,8 (1.7%)
+C,,Topics,media-broadcast-signage,,,,,keep,8 (1.7%)
+C,,Topics,parking-building-access,,,,,rename,7 (1.5%)
+C,,Topics,games-recreation-sports,,,,,keep,7 (1.5%)
+C,,Topics,building-utility-monitoring,,,,,reword definition/rules,4 (0.9%)
+C,,Methods,sensing-and-data-acquisition,,,,,reword definition/rules,87 (18.6%)
+C,,Methods,mechanical-design-and-prototyping,,,,,reword definition/rules,77 (16.5%)
+C,,Methods,embedded-machine-automation,,,,,reword definition/rules,75 (16.0%)
+C,,Methods,mechanical-property-testing,,,,,reword definition/rules,65 (13.9%)
+C,,Methods,survey-and-user-evaluation,,,,,reword definition/rules,61 (13.0%)
+C,,Methods,motor-motion-and-positioning,,,,,reword definition/rules,59 (12.6%)
+C,,Methods,material-handling-machinery,,,,,reword definition/rules,55 (11.8%)
+C,,Methods,data-communications-and-telemetry,,,,,reword definition/rules,55 (11.8%)
+C,,Methods,feedback-and-process-control,,,,,reword definition/rules,52 (11.1%)
+C,,Methods,material-characterization,,,,,reword definition/rules,49 (10.5%)
+C,,Methods,plastic-flow-simulation,,,,,reword definition/rules,46 (9.8%)
+C,,Methods,injection-mold-design,,,,,reword definition/rules,46 (9.8%)
+C,,Methods,injection-mold-fabrication,,,,,reword definition/rules,46 (9.8%)
+C,,Methods,injection-molding-trials,,,,,reword definition/rules,46 (9.8%)
+C,,Methods,power-electronic-conversion,,,,,reword definition/rules,42 (9.0%)
+C,,Methods,database-and-web-systems,,,,,reword definition/rules,40 (8.5%)
+C,,Methods,remote-and-mobile-control,,,,,reword definition/rules,30 (6.4%)
+C,,Methods,welding-and-joining,,,,,keep,28 (6.0%)
+C,,Methods,fluid-power-actuation,,,,,reword definition/rules,27 (5.8%)
+C,,Methods,signals-and-instrumentation,,,,,reword definition/rules,26 (5.6%)
+C,,Methods,application-and-interface-development,,,,,reword definition/rules,26 (5.6%)
+C,,Methods,machining-cutting-and-tooling,,,,,keep,25 (5.3%)
+C,,Methods,authentication-and-access-control,,,,,reword definition/rules,24 (5.1%)
+C,,Methods,maintenance-reliability-and-quality,,,,,reword definition/rules,23 (4.9%)
+C,,Methods,plc-and-ladder-control,,,,,keep,22 (4.7%)
+C,,Methods,process-improvement-and-work-study,,,,,reword definition/rules,22 (4.7%)
+C,,Methods,composite-material-fabrication,,,,,reword definition/rules,20 (4.3%)
+C,,Methods,surface-and-degradation-testing,,,,,keep,20 (4.3%)
+C,,Methods,multimedia-and-elearning,,,,,keep,19 (4.1%)
+C,,Methods,thermal-processing-and-cooling,,,,,reword definition/rules,19 (4.1%)
+C,,Methods,experimental-and-statistical-analysis,,,,,reword definition/rules,18 (3.8%)
+C,,Methods,polymer-processing,,,,,keep,16 (3.4%)
+C,,Methods,energy-generation-and-storage,,,,,keep,16 (3.4%)
+C,,Methods,cementitious-material-processing,,,,,keep,15 (3.2%)
+C,,Methods,engineering-modeling-and-simulation,,,,,keep,13 (2.8%)
+C,,Methods,environmental-and-fluid-processing,,,,,reword definition/rules,13 (2.8%)
+C,,Methods,sheet-metal-die-engineering,,,,,keep,9 (1.9%)
+C,,Methods,geotechnical-testing,,,,,keep,9 (1.9%)
+C,,Methods,computer-vision-and-imaging,,,,,reword definition/rules,9 (1.9%)
+C,,Methods,rf-antennas-and-electromagnetics,,,,,keep,8 (1.7%)
+CM,,,Additive Manufacturing,,,,,,
+CM,,,Nondestructive Testing,,,,,,
+CM,,,Surface Treatment and Coating Processes,,,,,,
+CM,,,Automatic Identification and Tracking,,,,,,

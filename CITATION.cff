@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the paper."
+license: [MIT, CC-BY-4.0]
+title: "LLM-Wiki innovation mapping of a thesis corpus: data, prompts and code"
+type: dataset
+authors:
+  - given-names: Sageemas
+    family-names: Na Wichian
+  - given-names: Tanapol
+    family-names: Kosolwattana
+preferred-citation:
+  type: conference-paper
+  title: "LLM-Wiki-Based Innovation Mapping for Institutional Thesis Knowledge Management"
+  authors:
+    - given-names: Sageemas
+      family-names: Na Wichian
+    - given-names: Tanapol
+      family-names: Kosolwattana
+  conference:
+    name: "DASA'26"
+  year: 2026

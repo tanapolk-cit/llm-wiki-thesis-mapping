@@ -1,0 +1,105 @@
+# ============================================================================
+# LLM-Wiki Thesis Evaluation Vault - central configuration (single source of truth)
+# ============================================================================
+# Weighting policy: EQUAL weights (no free parameters to defend).
+# The literature backs the STRUCTURE of each measure (rubric criteria; novelty =
+# distance + combination + advancement), NOT the exact decimals. Robustness is
+# demonstrated by the sensitivity analysis (ops/scripts/sensitivity.py), not by
+# citing a number. All scripts and scoring pages read parameters from THIS file.
+# ============================================================================
+
+corpus_version: 3                 # bump + re-freeze snapshot whenever the corpus changes
+corpus_dir: "raw_theses/raw_theses"   # source PDFs (note: double-nested)
+
+weights:
+  # Quality: 5 rubric criteria, equal (0.20 each). Each scored 1-5.
+  quality:
+    problem_clarity: 0.20
+    method_appropriateness: 0.20
+    implementation_completeness: 0.20
+    evaluation_strength: 0.20
+    result_traceability: 0.20
+  # Similarity: 3 label dimensions, equal. contribution_type REMOVED by design.
+  similarity:
+    methods: 0.3333
+    topics: 0.3333
+    triz: 0.3333
+  # Novelty: 3 components, equal.
+  novelty:
+    distance: 0.3333
+    combination: 0.3333
+    advancement: 0.3333
+  # Confidence: 3 factors, equal.
+  confidence:
+    extraction: 0.3333
+    evidence: 0.3333
+    availability: 0.3333
+
+# Conventionality = mean label-similarity to a thesis's k nearest neighbours.
+# If fewer than k comparison candidates exist, use all available and lower confidence.
+topk: 3
+
+# A neighbour only counts toward confidence's "comparison availability" if its label similarity
+# is at least this value. Raw co-label counts saturate at corpus scale (everyone shares a common
+# method); requiring meaningful overlap keeps the availability factor informative.
+similarity_meaningful_threshold: 0.15
+
+# Controlled extraction status -> numeric factor (0-1) for the confidence formula.
+status_to_score:
+  text_ok: 1.0
+  ocr_complete: 0.8
+  text_noisy: 0.6
+  metadata_partial: 0.5
+  ocr_needed: 0.2
+
+# related_thesis_availability: count of comparison candidates -> 0-1 factor.
+availability_bands:
+  - {min_count: 0, score: 0.0}
+  - {min_count: 1, score: 0.4}
+  - {min_count: 3, score: 0.7}
+  - {min_count: 5, score: 1.0}
+
+# Sensitivity analysis sweep (applied around the equal-weight baseline).
+sensitivity:
+  weight_deltas: [-0.10, -0.05, 0.05, 0.10]
+  topk_values: [2, 3, 5, 10]
+
+# Score scale policy: report final Quality / Novelty / Confidence on 1-5.
+# Keep 0-1 intermediates in the evaluation table. Convert 0-1 novelty -> 1-5 via 1 + 4*x.
+scales:
+  report_scale: "1-5"
+  novelty_0_1_to_1_5: "1 + 4 * novelty01"
+
+# Layer 2 relabelling (spec/relabel-plan.md). Decisions A-M are locked; change only with the user.
+relabel:
+  model_id: "gpt-5.6-sol"         # decision B (revised 2026-10-29): one pinned model for every phase, via Codex
+  engine: "codex"                 # codex = ops/scripts/relabel_codex_run.py; claude = subagents per prompts/RUNBOOK.md
+  codex_effort: "medium"          # model_reasoning_effort passed to codex exec
+  codex_parallel: 4               # codex exec processes in flight at once
+  codex_timeout_s: 600            # per-thesis wall-clock limit
+  agent_model: "opus"             # (engine claude only) Agent-tool model alias
+  parallelism: 8                  # subagents in flight at once
+  seed_worklist: 20261029         # p1/p3 order
+  seed_p4: 20261030               # p4 stability re-run sample + order
+  p4_n: 50
+  pilot_n: 10                     # first N of the worklist
+  max_attempts: 2                 # first try + one re-queue with the validator's error message
+  # per-thesis label counts
+  p1_topics: [1, 3]
+  p1_methods: [1, 4]
+  p3_topics: [1, 3]
+  p3_methods: [1, 4]
+  p3_triz: [0, 3]
+  # evidence strings (verbatim from raw/sections/<id>.md)
+  evidence_min_chars: 10
+  evidence_max_chars: 300
+  evidence_fuzzy_min: 0.90        # fallback match ratio -> pass with warning
+  # codebook granularity (decision D)
+  codebook_min_labels: 25
+  codebook_max_labels: 40
+  codebook_max_share: 0.25
+  codebook_min_theses: 3
+  # p3r boilerplate level 2 (decision F)
+  rewrite_min_chars: 250          # a narrative section shorter than this is rewritten
+  rewrite_abstract_overlap: 0.60  # share of a section's word 6-grams found in the English abstract
+  rewrite_ngram: 6

@@ -1,0 +1,439 @@
+id,dimension,label,rationale,design_decision,evidence,corpus_version
+t1126,topics,engineering-technical-education,The principal application is an instructional laboratory kit with experiment worksheets for studying renewable-energy generation.,,สร้างชุดทดลองเครื่องมือวัดและเอกสารการทดลองพร้อมเฉลย 1 ชุด,3
+t1126,topics,electric-power-energy,The kit studies electrical generation from wind and photovoltaic sources while connected to loads.,,"A main purpose of this thesis is to make kits for 
+studying about generating electrical energy while connecting with Load and studying wind solar 
+energy under the same principle.",3
+t1126,methods,energy-generation-and-storage,The work constructs and experimentally evaluates wind and photovoltaic electrical-generation systems.,,"ในส่วนของการดำเนินงานการทดลอง ได้ทำการทดลองในส่วนของ Photovoltaic Cell และ 
+Wind Generator",3
+t1126,methods,sensing-and-data-acquisition,"An Arduino acquires analog measurements from electrical and environmental sensors, converts them to digital data, and sends them for display.",,"ใช้บอร์ด Arduino Mega 2560 เป็นตัวรับสัญญาณอนาล็อกแปลงเป็นสัญญาณ
+ดิจิตอล(A/D)",3
+t1126,methods,signals-and-instrumentation,The thesis implements signal conditioning and virtual instrumentation in LabVIEW for measurement visualization and testing against standard instruments.,,ต้องทำการทดสอบเทียบค่ากับเครื่องมือวัดมาตรฐาน,3
+t1126,methods,application-and-interface-development,LabVIEW and Arduino IDE are integrated to create a graphical computer interface displaying multiple measured variables.,,"ทางด้านซอฟแวร์จะแสดงผลผ่านทาง โปรแกรม LabVIEW โดย
+โปรแกรม LabVIEW ทำงานร่วมกับ Arduino IDE",3
+t1126,triz,1,"The trainer is explicitly segmented into separate sections with different functions, matching modular segmentation.",Divide the experimental board into ten functionally distinct sections.,"ในบอร์ดชุดทดลองกังหันลมและโซล่าเซลล์นี้ได้ออกแบบโดยจะแบ่งเป็นส่วนต่างๆ การ
+ทำงานของแต่ละส่วนก็จะมีความแตกต่างกัน โดยจะแบ่งเป็น 10 ส่วนดังนี้",3
+t1126,triz,2,The capacitor extracts the interfering noise component so that the useful voltage signal becomes steadier.,Add a capacitor to filter interference before the signal enters the Arduino.,"จึงต้องทำการเพิ่มคาปาซิเตอร์
+เข้าไปเพื่อทำการกรองสัญญาณก่อนเข้าบอร์ด Arduino",3
+t1126,triz,5,Two renewable-generation systems and their measurement functions are brought together in a single instructional apparatus.,Consolidate wind-generator and photovoltaic-cell experiments and measurements into one kit.,โครงงานปริญญานิพนธ์นี้เป็นการสร้างชุดทดลอง Wind and Photovoltaic Cell Generator,3
+t1161,topics,engineering-technical-education,The work develops a practical industrial-automation trainer specifically for laboratory instruction in a technical course.,,เพื่อพัฒนาชุดฝึกปฏิบัติระบบควบคุมงานอัตโนมัติ,3
+t1161,methods,maintenance-reliability-and-quality,"The method inspects deterioration, analyzes faults, selects replacement components, performs maintenance, and verifies operation through testing.",,"3.1  การศึกษาความเสื่อมสภาพ
+3.2  วิเคราะห์ปัญหา
+3.3  เลือกอุปกรณ์
+3.4  เปลี่ยนอุปกรณ์และจัดท าแบบเรียนภาษาไทย
+3.5  วิธีการตรวจสอบ",3
+t1161,triz,none,"The excerpt documents conventional inspection, maintenance, component replacement, and testing, but does not clearly evidence a concrete design decision matching a TRIZ inventive principle.",,,3
+t1176,topics,agriculture-cultivation-irrigation,The system directly controls the cultivation environment and water delivery for a mushroom farm.,,เพื่อพัฒนาต่อยอดเครื่องควบคุมอุณหภูมิและความชื้นในฟาร์มเห็ดระบบปิด,3
+t1176,methods,feedback-and-process-control,Measured temperature and humidity are fed back to switch the heater and water pump at specified thresholds.,,"เซนเซอร์ท าการวัดอุณหภูมิและความชื้น แล้วท าการประมวลผลกับโปรแกรมที่ท าการเขียน
+เพื่อควบคุมอุณหภูมิและความชื้นไว้",3
+t1176,methods,environmental-and-fluid-processing,A water-filtration stage is added to prevent blockage in the farm's humidification system.,,เพิ่มชุดกรองน ้าเพื่อลดการอุดตันของระบบ,3
+t1176,triz,23,This is a concrete closed-loop feedback design in which measured environmental conditions drive corrective actions.,Use sensor measurements and programmed thresholds to switch the heater and misting pump on and off.,"ถ้าหากอุณหภูมิในฟาร์มเพาะเห็ดต ่ากว่า 30°C ระบบจะสั่งให้
+ฮีตเตอร์ท างานจนกว่าอุณหภูมิในฟาร์มเพาะเห็ดจะสูงถึง 40°C จากนั้นระบบจะสั่งให้ฮีตเตอร์ตัด
+การท างาน",3
+t1176,triz,31,The added filter is a porous element introduced specifically to reduce system clogging.,Add a water-filter set upstream of the delivery system.,เพิ่มชุดกรองน ้าเพื่อลดการอุดตันของระบบ,3
+t1179,topics,engineering-technical-education,The converter is explicitly developed as an experimental apparatus for practical technical instruction.,,1.2.1  เพืZอเป็นอุปกรณ์ทดลองในวิชาภาคปฏิบัติ,3
+t1179,topics,electric-power-energy,The apparatus principally converts and supplies DC electrical power through a forward-converter circuit.,,เพืZอศึกษาการออกแบบและการทำงานของวงจรฟอร์เวิร์ดคอนเวอร์เตอร์,3
+t1179,methods,power-electronic-conversion,"The thesis designs and tests a PWM-switched forward converter using MOSFET or IGBT power switches, gate driving, and protection circuitry.",,"สามารถสร้างสัญญาณพัลส์ ในการควบคุมสวิตช์และการเลือกใช้สวิตช์ โดยใช้เป็น POWER 
+MOSFET และ IGBT ในการทดลอง",3
+t1179,methods,feedback-and-process-control,Output-voltage feedback changes PWM duty cycle to regulate the converter output at 12 V.,,"ใช้การ Feedback ของสัญญาณป้อนกลับ เข้ามาเพื(อ
+ควบคุมแรงดันเอาต์พุตของชุดทดลองวงจรฟอร์เวิร์ดคอนเวอร์เตอร์ให้คงที( ที( 12V",3
+t1179,triz,1,"The hardware is explicitly segmented into power-supply, pulse-control, gate-drive, converter, and overcurrent-protection subsystems.",Divide the trainer into five functional circuit sections.,ชุดทดลองวงจรฟอร์เวิร์ดคอนเวอร์เตอร์จะแบ่งการทำงานออกเป็น 5 ภาค ได้แก่,3
+t1179,triz,23,A closed feedback loop corrects PWM operation to maintain constant output voltage.,Feed the output signal back to the TL494 controller to vary duty cycle and hold the output at 12 V.,"การป้อนกลับของสัญญาณ เพื(อคงค่าแรงดัน จะสามารถทำได้ด้วยการใช้ OP-AMP ภายในของ 
+ไอซีที(จะส่งสัญญาณ Feedback เพื(อควบคุมเอาต์พุตให้มีช่วงการทำงานเปลี(ยนไป",3
+t1179,triz,11,The dedicated cutoff is a fail-safe prepared in advance to prevent converter damage during an overload.,Add an LM358-based overcurrent circuit that commands the TL494 to stop pulsing above 2 A.,"IC 
+LM358 ให้ IC TL494 ซึ(งทำหน้าที(สร้างสัญญาณพัลส์หยุดการทำงานทันทีที(มีกระแสเกิน 2A",3
+t1194,topics,engineering-technical-education,"The machine is explicitly intended as practical equipment for welding skills training, satisfying the technical-education application criterion.",,เพื่อออกแบบและสร้างเครื่องตัดบากมุมปลายท่อส าหรับช่วยในการฝึกหัดงานเชื่อม,3
+t1194,topics,machine-tools-maintenance,"The thesis centers on a purpose-built cutting machine that performs pipe-end beveling, directly meeting the machine-tool and cutter criterion.",,เป็นเครื่องตัดบากมุมปลายท่อส าหรับช่วยในการฝึกหัดงานเชื่อม,3
+t1194,methods,mechanical-design-and-prototyping,"The team designed, constructed, and physically evaluated a mechanical bevel-cutting machine with multiple mechanisms and fixtures.",,The project team designed and constructed the pipe end bevel cutting machine to assist in the welding training,3
+t1194,methods,machining-cutting-and-tooling,The method uses a cutting head and workholding arrangement to remove material and form a specified bevel on pipe ends.,,สามารถตัดบากมุมปลายท่อพร้อมกับตัดแยก,3
+t1194,methods,motor-motion-and-positioning,"An electric motor provides rotary motion to the pipe-holding assembly, with its speed adjusted for cutting.",,สวิตซ์เพื่อท าการหมุนชุดจับยึดท่อ โดยใช้,3
+t1194,triz,5,Combining bevel formation and pipe separation in the same cutting operation matches Merging.,Configure the machine to bevel the pipe end while also cutting the pipe apart.,สามารถตัดบากมุมปลายท่อพร้อมกับตัดแยก,3
+t1194,triz,13,Moving the workpiece past the positioned cutting head exemplifies inversion of which element moves during cutting.,Rotate the clamped pipe with a motor after positioning the cutting head.,สวิตซ์เพื่อท าการหมุนชุดจับยึดท่อ โดยใช้,3
+t1194,triz,15,An adjustable cutting angle and movable head holder directly match the Dynamics principle.,Make the cutting-head holder angle-adjustable and movable.,สามารถปรับตั้งมุมส าหรับการตัดได้โดยง่ายและแม่นย าตามมุมที่ต้องการ,3
+t1202,topics,healthcare-rehabilitation,The prototype directly supports clinicians performing minimally invasive surgery and handling suturing tasks.,,เพื่อศึกษาด้านการสร้างและออกแบบแขนหุ่นยนต์ดาวินชีช่วยผ่าตัด,3
+t1202,topics,robotics-autonomous-systems,The work centers on constructing and controlling a multi-joint robotic arm for manipulation in confined spaces.,,1.3.1 สามารถสร้างและสั่งการท างานของแขนหุ่นยนต์ดาวินชีช่วยผ่าตัด,3
+t1202,methods,mechanical-design-and-prototyping,"The researchers designed, constructed, assembled, and functionally evaluated a physical surgical-arm mechanism.",,จากผลการด าเนินการสร้างแขนหุ่นยนต์ดาวินชีช่วยผ่าตัด ประกอบชิ้นส่วนและอุปกรณ์ทั้งหมด,3
+t1202,methods,feedback-and-process-control,"DC-motor position was regulated using PID control, meeting the criterion for closed-loop position control.",,"5.2.5 ควบคุมต าแหน่งดีซีมอเตอร์โดยใช้พีไอดีคอนโทรลได้ยาก เนื่องจากต้องการเคลื่อนที่ใน
+มุมที่ละเอียดมาก",3
+t1202,methods,signals-and-instrumentation,The system conditions noisy analog command signals using smoothing and low-pass filtering before motor control.,,ท าการเขียนการกรองค่าแบบเฉลี่ยค่า (smooth) และความถี่ต่ ากว่าผ่านได้ (Low-pass filter),3
+t1202,triz,1,"The robot is explicitly organized into four separately assembled functional sections, matching modular segmentation.","Divide the completed robot into control-arm, surgical-end, manual-controller, and electrical subsystems.","แบ่งเป็น 4 ส่วนดังนี้ 
+
+4.1.1) แขนควบคุม 
+
+4.1.2) ปลายแขนผ่าตัด 
+
+4.1.3) ชุดบังคับด้วยมือ 
+
+4.1.4) ระบบไฟฟ้า",3
+t1202,triz,15,Independent relative motion at the joints makes the mechanism dynamically reconfigurable for confined-space manipulation.,Use articulated joints that move independently and a rotatable surgical end effector.,"ซึ่งแต่ละจุดหมุนจะเคลื่อนที่อย่างอิสระ ส่วนของปลายแขนผ่าตัด
+จะติดอยู่กับชิ้นส่วนปลายสุดของแขนควบคุม ซึ่งปลายแขนผ่าตัดจะสามารถหมุนได้ประมาณ       
+180 องศา",3
+t1202,triz,23,The explicit use of PID for motor-position correction is a concrete closed-loop feedback decision.,Apply PID control to regulate the DC motor's position for fine angular motion.,"5.2.5 ควบคุมต าแหน่งดีซีมอเตอร์โดยใช้พีไอดีคอนโทรลได้ยาก เนื่องจากต้องการเคลื่อนที่ใน
+มุมที่ละเอียดมาก",3
+t1205,topics,welding-joining-fabrication,The study centers on laser-weld parameters and their effects on joint geometry and mechanical performance.,,"เพื่อให้ทราบถึงความแข็งแรงและขนาดรูปร่างของแนวเชื่อมจากพารามิเตอร์ของ
+กระบวนการเชื่อมเลเซอร์",3
+t1205,methods,welding-and-joining,AISI 304 plates are joined by laser welding while laser power and frequency are varied.,,"ท าการเชื่อมแบบท่าราบ ด้วยกระบวนการเชื่อมเลเซอร์ (LBW) ใช้ลวดเติม Solid Wires
+ER 308 ขนาด Ø 0.5 มิลลิเมตร  ตามมาตรฐาน AISI A5.9",3
+t1205,methods,mechanical-property-testing,"Tensile testing measures the welded specimens’ load, stress, extension, and elongation properties.",,"4.1.1 ผลการทดสอบแรงดึง (Tensile Testing) 
+ตาราง 4-1  ตารางค่าทดสอบแรงดึงที่ได้จากการทดสอบ",3
+t1205,methods,material-characterization,Prepared weld sections are microscopically examined to characterize macrostructure and weld dimensions.,,"เป็นการทดสอบเพื่อตรวจสอบความสมบูรณ์ของแนวเชื่อม โครงสร้างของรอยเชื่อมและ
+รวมถึงอิทธิพลของก าลังงาน และความถี่ ที่ได้รับจากการเชื่อมเลเซอร์ ที่ส่งผลต่อรูปร่างของแนว
+เชื่อมด้วย ตรวจสอบหาความกว้าง ความนูน และความซึมลึกของแนวเชื่อม",3
+t1205,triz,19,"Using frequency-defined laser operation is a concrete periodic-action decision, with frequency varied to improve weld penetration and strength.","Operate the laser-welding process periodically at selected frequencies of 4, 6, and 8 Hz.","ก าลังงาน 2 , 2.5 และ 3 กิโลวัต และที่ความถี่ 4 , 6 และ 8 เฮิรตซ์",3
+t1205,triz,39,Argon shielding replaces the normal welding atmosphere with an inert gas environment.,Shield the laser weld with 99.9% argon flowing at 15 liters per minute.,ใช้แก๊สอาร์กอน (Ar) ในการปกคลุมด้วยอัตราการไหล 15 ลิตร/นาที,3
+t1211,topics,metals-surface-engineering,"The study primarily investigates corrosion behavior as a metallic-material property across base metal, weld, and heat-affected regions.",,"เพื่อศึกษาอัตราการกัดกร่อนที่เกิดขึ้นกับ บริเวณโลหะชิ้นงาน (Base metal) แนวเชื่อม
+(Weld) และบริเวณกระทบร้อน (HAZ) ของเหล็กกล้าคาร์บอน ASTM A36 โดยเทคนิคเคมีไฟฟ้า",3
+t1211,methods,welding-and-joining,Flux-cored arc welding is performed while varying welding current across five specified levels.,,"การเชื่อมชิ้นงานใช้ท่าราบในการเชื่อม จะใช้กระแสไฟที่ก าหนดไว้ คือ 180, 200, 220, 240,
+260 แอมแปร์ ตามล าดับ",3
+t1211,methods,surface-and-degradation-testing,Corrosion rates are experimentally measured using an electrochemical Tafel-plot technique.,,ใช้เทคนิคเคมีไฟฟ้าในการหาอัตราการกัดกร่อน (Tafel plot) ด้วยเครื่อง Potentiostate,3
+t1211,methods,mechanical-property-testing,The welded specimens undergo tensile testing to quantify their mechanical performance.,,ตารางที่ 4-1  แสดงผลการทดสอบแรงดึง,3
+t1211,methods,material-characterization,Macrostructural examination is conducted on welds produced at the five current and heat-input conditions.,,"4.2  โครงสร้างมหภาคของชิ้นงานที่เชื่อมด้วยขนาดกระแสไฟเชื่อม 180, 200, 220, 240 และ 260
+แอมแปร์ (Heat Input 1.242, 1.38, 1.518, 1.656 และ 1.794 kJ/mm) และผลการทดสอบเชิงกล",3
+t1211,triz,35,The experiment deliberately changes the welding-current and heat-input parameters to improve corrosion resistance.,"Vary the welding current among 180, 200, 220, 240, and 260 A, thereby changing heat input, to determine the condition with the lowest corrosion.","การเชื่อมชิ้นงานใช้ท่าราบในการเชื่อม จะใช้กระแสไฟที่ก าหนดไว้ คือ 180, 200, 220, 240,
+260 แอมแปร์ ตามล าดับ",3
+t1217,topics,parking-building-access,"The website supports facility navigation by locating buildings, rooms, and people within shared university premises.",,"5. ค้นหาข้อมูล เช่น ชือ ตึก-ห้อง และบุคคลใน อาคาร 42, 62, 63 และ 65",3
+t1217,methods,database-and-web-systems,The project develops a PHP website backed by a MySQL database for structured information storage and retrieval.,,ใช้ ภาษา PHP ทำงานร่วมกับระบบฐานข้อมูล MySQL ใช้ JavaScript ใน,3
+t1217,methods,survey-and-user-evaluation,User satisfaction was surveyed and summarized with an overall mean score.,,ความพึงพอใจโดยรวมเท่ากับ 4.55,3
+t1217,triz,24,PHP acts as a go-between that enables JavaScript to retrieve route-coordinate data from a database it cannot access directly.,Use PHP as an intermediary between the MySQL database and JavaScript.,"แนวทางการแก้ปัญหาคือ การใช้ PHP เข้ามาช่วยเป็นสื)อกลางในการติดต่อระหว่าง
+ฐานข้อมูลกับ Java Script เพื)อใช้สามารถดึงข้อมูลจาก data base ไปใช้งานได้นั>นเอง",3
+t1220,topics,household-personal-products,The principal end product is a discrete household accessory designed to hold clothes on a wall.,,เพื่อออกแบบชิ้นงานราวแขวนเสื้อผ้าติดฝาผนัง,3
+t1220,topics,industrial-equipment-production,The work also centers on designing and constructing an injection mold as specialized production tooling.,,เพื่อออกแบบและสร้างแม่พิมพ์ฉีดราวแขวนเสื้อผ้าติดฝาผนัง,3
+t1220,methods,plastic-flow-simulation,Moldex3D CAE is used to simulate molten-plastic flow and derive preliminary injection conditions.,,วิเคราะห์การไหลตัวของพลาสติกด้วยซอฟต์แวร์ ( Moldex3D ),3
+t1220,methods,injection-mold-design,"The project designs and drafts the injection mold, including its two-plate configuration.",,"The mold used on this 
+project is two-plate mold of 1 set.",3
+t1220,methods,injection-mold-fabrication,The methodology explicitly includes construction of the designed plastic injection mold.,,3.5  ขั้นตอนการสร้างแม่พิมพ์ฉีดพลาสติกราวแขวนเสื้อผ้าติดฝาผนัง,3
+t1220,methods,injection-molding-trials,"The fabricated mold is physically installed, used for injection, and the molded part is inspected for completeness.",,4.2.7  ปิดแม่พิมพ์และฉีดจริง,3
+t1220,triz,26,A computational model is used as a lower-cost copy of the physical injection process to observe expected behavior before molding.,Use Moldex3D simulation of molten-plastic flow before actual injection to establish preliminary molding conditions.,"then used to analyze the flow rate of melt 
+plastic by Moldex3D program.",3
+t1222,topics,water-wastewater-sanitation,The principal application is treating synthetic wastewater contaminated with pharmaceutical products.,,"เพื่อศึกษาประสิทธิภาพของหินสังเคราะห์ผสมดินลูกรังในการบำบัดน้ำเสีย
+สังเคราะห์จากผลิตภัณฑ์ยา",3
+t1222,methods,environmental-and-fluid-processing,The study treats pharmaceutical wastewater through Fenton oxidation in batch tests while varying treatment conditions.,,การทดลองเพื่อสร้างปฏิกิริยาเฟนตัน จะใช้แหล่งไอออนของเหล็กจากหินสังเคราะห์,3
+t1222,methods,cementitious-material-processing,"The artificial rock is produced by proportioning, mixing, molding, and curing cement with laterite and activated carbon.",,ปูนซีเมนต์ : ดินลูกรัง : ถ่านกัมมันต์ : น้ำ เท่ากับ 1 : 3 : 3 : 1.5 โดยปริมาตร,3
+t1222,methods,mechanical-property-testing,Compressive strength is experimentally measured to verify that the artificial rock can withstand reactor loads.,,ผลการทดสอบก้าลังอัดของหินสังเคราะห์ที่ผ่านการบ่ม 14 วัน มีค่าเท่ากับ 21.03 ksc,3
+t1222,methods,material-characterization,Physical characterization includes water absorption and unit-weight measurements of the fabricated rock.,,"การทดสอบหาค่าหน่วยน้ำหนักและค่าหน่วยน้ำหนักบรรจุของหินสังเคราะห์ พบว่าหน่วยน้ำหนัก
+ของหินสังเคราะห์มีค่าเท่ากับ 1.611 g/cm3",3
+t1222,triz,31,Making the treatment medium porous allows wastewater to penetrate and interact with the active material.,"Fabricate the artificial rock with a porous, water-permeable structure.",หินสังเคราะห์นั้นมีลักษณะเป็นรูพรุนน้้าสามารถซึมผ่านได้,3
+t1222,triz,38,The treatment deliberately uses the strong oxidant hydrogen peroxide to degrade pharmaceutical contaminants.,Add hydrogen peroxide to iron ions supplied by the artificial rock to generate a Fenton oxidation reaction.,เติมสารละลายไฮโดรเจนเปอร์ออกไซด์ (H2O2) ลงไปในระบบ,3
+t1222,triz,40,"The treatment medium combines multiple constituents so that one molded material provides structural support, iron, and adsorption functionality.","Form a hybrid artificial rock from cement, laterite, activated carbon, and water.","หินสังเคราะห์จะมี
+ส่วนผสมระหว่าง ปูนซีเมนต์ : ดินลูกรัง : ถ่านกัมมันต์ : น้ำ เท่ากับ 1 : 3 : 3 : 1.5 โดยปริมาตร",3
+t1256,topics,healthcare-rehabilitation,The study directly improves outpatient medical-record services and therefore serves patients and clinical service operations.,,เพื่อเพิ่มประสิทธิภาพของการให้บริการในงานเวชระเบียน ด้วยการก าจัดความสูญเปล่า,3
+t1256,methods,process-improvement-and-work-study,The thesis applies lean process-flow and time analysis to redesign a healthcare service workflow and reduce waiting waste.,,"3.4  ศึกษาเวลาที่ใช้ของการให้บริการแต่ละกระบวนการ
+3.5  สร้างแผนภาพการไหลของกระบวนการแสดงความสัมพันธ์ของระบบสถานะปัจจุบัน",3
+t1256,triz,10,"Required service preparation is performed before the patient's turn, matching Preliminary action.",Have staff retrieve existing patients' records in advance and let new patients complete forms while waiting.,"สามารถตรวจค้นประวัติของผู้เข้าบริการรายเก่ารอไว้ได้เลยในกระบวนการนี้ก็จะส่งผลกระทบต่อ
+การรอคิวเรียกจากเจ้าหน้าที่จะลดลงเนื่องจากเจ้าหน้าที่มีแฟ้มประวัติรอผู้เข้าใช้บริการอยู่แล้ว",3
+t1256,triz,32,"Color and visual contrast are deliberately used to make queue-machine operation easier to understand, matching Color changes.",Add clearly visible colors and characters to the queue-machine instructions.,"Provided the indication to understand how the use of queuing 
+machine with color and characters that can be clearly visible and easy to understand",3
+t1257,topics,metals-surface-engineering,The thesis centers on heat treatment and measurement of the resulting hardness of AISI 1045 steel.,,สามารถใช้งานชุดทดสอบนี้เพื่อหาความสัมพันธ์ระหว่างอัตราการเย็นตัวและค่าความแข็งหลังการชุบแข็งได้อีกด้วย,3
+t1257,topics,engineering-technical-education,The constructed Jominy test set is explicitly intended for students to study and perform practical hardening tests.,,"ทางคณะผู้จัดทำมีจุดประสงค์
+เพื่อให้นักศึกษาที่สนใจในงานด้านการชุบแข็งได้ศึกษาขั้นตอนการทำงานของชุดทดสอบ",3
+t1257,methods,mechanical-design-and-prototyping,"The team designed, constructed, assembled, and evaluated a physical Jominy testing machine.",,"ออกแบบสร้างเครื่องทดสอบความสามารถในการชุบแข็งแบบโจมินี โดยมีขนาด 
+กว้าง 50 เซนติเมตร ยาว 50 เซนติเมตร และสูง 116 เซนติเมตร",3
+t1257,methods,mechanical-property-testing,Hardness was experimentally measured at J positions on four specimens using a Rockwell hardness tester.,,"จากนั้นจึงทำการวัดค่าความแข็งของชิ้นงานทดสอบ
+ทั้ง 4 ชิ้น ตามตำแหน่ง J Position ด้วยเครื่องทดสอบความแข็ง Rockwell (HRC)",3
+t1257,methods,thermal-processing-and-cooling,The method uses controlled end-quenching to establish cooling rates and resulting steel hardness.,,"สามารถคงระดับความสูงนี้ไว้ตลอดการทดสอบเพื่อให้อัตราการ
+เย็นตัวของชิ้นงานทดสอบแต่ละชิ้นใกล้เคียงกัน",3
+t1257,methods,sensing-and-data-acquisition,Water temperature and jet height were measured and recorded during testing to verify operating conditions and performance.,,"เทอร์โมมิเตอร์ (Thermometer) ใช้สำหรับตรวจวัดอุณหภูมิของนํ้าในช่วงก่อน
+และระหว่างการทดสอบ",3
+t1257,triz,1,Separating the machine into independently designed components is a direct application of modular segmentation.,Design the machine's main components separately for dimensional control and then assemble them.,"the project team designed the main components of this testing 
+machine separately, so that it was convenient to control size and dimension of each component 
+more accurately, after that they were altogether assembled.",3
+t1257,triz,15,The adjustable valve makes the quenching-water characteristic controllable so the required height can be maintained.,Provide a separate valve that allows the operator to turn the water on or off and adjust jet height.,"with the separate valve 
+for turning water on and off and for adjusting the water height.",3
+t1264,topics,industrial-automation-handling,"The thesis develops fixed automated equipment that identifies, conveys, and sorts parcel boxes into designated bags.",,เพื่อสร้างระบบคัดแยกกล่องพัสดุไปรษณีย์ด้วย RFID,3
+t1264,methods,material-handling-machinery,The system uses a conveyor and separation mechanism as an integrated line for moving and sorting physical parcels.,,"After that the parcel will be sent by conveyor 
+to separation point",3
+t1264,methods,fluid-power-actuation,A solenoid circuit commands a pneumatic cylinder to divert parcels during sorting.,,"ส่งคําสั่งไปยังวงจรขับโซลินอยด์
+เพื่อไปสั่งการกระบอกลมให้ทํางานคัดแยกลงในถุงรองรับกล่องพัสดุ",3
+t1264,methods,embedded-machine-automation,An ATMEGA microcontroller processes RFID data and sequences the parcel-sorting actuator.,,"ตัวอ่าน RFID อ่านค่าจาก Tag และนําค่าไปประมวลผลยัง
+ไมโครคอนโทรลเลอร์ เมื่อไมโครคอนโทรลเลอร์ประมวลผลเสร็จก็ส่งคําสั่งไปยังวงจรขับโซลินอยด์",3
+t1264,triz,28,"RFID electromagnetic identification substitutes electronic sensing for the slower, error-prone manual visual method.",Replace visual reading and searching for handwritten postal codes with RFID tags and an electronic reader.,"The process of parcel sorting system by RFID will start when the parcel that has tag 
+attached pass through a sensor area of the RFID reader in which the reader will read data from the 
+tag and send data to microcontroller for processing.",3
+t1264,triz,29,"The sorting motion is produced by pressurized-air actuation, directly matching pneumatic substitution.",Use a solenoid-controlled air cylinder to divert parcels into their assigned bags.,"send to solenoid circuit 
+for controlling air cylinder in order to sort parcel into reserved bag as customized.",3
+t1264,triz,11,The warning and automatic stop are prepared fail-safe measures that limit overflow and malfunction consequences.,Stop the machine and issue a warning when a receiving bag is full or an error occurs.,"When the 
+reserved bag full of parcels, the signal will warn for carrying them out and in case if any error 
+occurred, the machine will stop working.",3
+t1265,topics,pollution-exposure-control,"The instrument directly monitors airborne dust density and particle count, meeting the criterion for assessing harmful environmental exposure.",,1.2.1  เพื่อออกแบบเชิงฮาร์ดแวร์ของเครื่องวัดปริมาณฝุ่นละอองในอากาศส่งข้อมูลแบบไร้สาย,3
+t1265,topics,electronics-instrumentation,The work centers on constructing an electronic measurement instrument using environmental sensors and a microcontroller.,,"Microcontroller (Arduino Nega 2560) was the 
+processor in the measurement and sent the data with ZigBee as the Protocol to transmit and 
+receive data to the computer to process and display it on the computer screen.",3
+t1265,methods,sensing-and-data-acquisition,"Dedicated sensors acquire dust density, particle-count, temperature, and humidity measurements for processing and display.",,"For the work of this instrument, it used Dust Density Sensor to measure the density of 
+air, Particle Dust Sensor to measure the dust amount, and 1 Module-SHT11 Humidity and Temp 
+Sensor to measure temperature and humidity.",3
+t1265,methods,data-communications-and-telemetry,"The measured data are transmitted wirelessly through ZigBee, and the communication range is tested at multiple distances.",,"4.3 การทดสอบระยะการส่งข้อมูลของเครื่องวัดปริมาณฝุ่นละอองในอากาศส่งข้อมูลแบบไร้
+สาย กับคอมพิวเตอร์ โดยมีระยะทางความห่างประมาณ 100 เมตร มีลักษณะเป็นพื้นที่มีเสากีดขวาง
+เล็กน้อย",3
+t1265,triz,1,"The display function is explicitly segmented into two independent output sections, matching modular division.",Divide the display subsystem into a local instrument display and a computer display.,"5.1.3   ชุดแสดงผล จะแบ่งชุดแสดงผลเป็น 2 ส่วน คือ ชุดแสดงผลที่เครื่องวัดปริมาณฝุ่น
+ละอองในอากาศส่งข้อมูลแบบไร้สาย กับ ชุดแสดงผลที่คอมพิวเตอร์",3
+t1265,triz,6,"One instrument performs several distinct environmental measurement functions, matching universality.","Integrate separate sensors for dust density, particle amount, temperature, and humidity into one measuring instrument.","For the work of this instrument, it used Dust Density Sensor to measure the density of 
+air, Particle Dust Sensor to measure the dust amount, and 1 Module-SHT11 Humidity and Temp 
+Sensor to measure temperature and humidity.",3
+t1266,topics,household-personal-products,The designed shoe hanger is a discrete everyday-use household holding product.,,เพื่อออกแบบชิ้นงานไม้แขวนรองเท้า,3
+t1266,topics,industrial-equipment-production,The work centers on designing and constructing a specialized injection mold as production tooling.,,เพื่อออกแบบแม่พิมพ์ฉีดพลาสติกไม้แขวนรองเท้า,3
+t1266,methods,plastic-flow-simulation,Moldex3D computationally simulates molten-plastic flow to identify defects and guide subsequent mold design.,,ใช้โปรแกรม Moldex3D  ในการวิเคราะห์จ าลองการไหลของพลาสติก,3
+t1266,methods,injection-mold-design,The project explicitly designs an injection mold for producing the shoe hanger.,,ขั้นตอนการออกแบบแม่พิมพ์ฉีดไม้แขวนรองเท้า,3
+t1266,methods,injection-mold-fabrication,"The designed injection mold is physically constructed, partly using CNC machining.",,"the mold was 
+drafted and made partly by CNC machine",3
+t1266,methods,injection-molding-trials,Physical injection trials are conducted to set processing conditions and inspect molded-part completeness.,,ปิดแม่พิมพ์และฉีดงานจริง,3
+t1266,triz,5,Combining two assembled parts into one component directly applies Merging by consolidating adjacent objects.,Integrate the former two-piece hanger into a single molded component.,ออกแบบชิ้นงานให้มีลักษณะเป็นชิ้นเดียวกันจากเดิม 2 ชิ้นประกอบกัน,3
+t1272,topics,games-recreation-sports,The primary application is the development and play of an interactive Thai checkers game.,,Thai Horse Interactive Game,3
+t1272,methods,application-and-interface-development,The thesis develops a Windows desktop game application with an interactive graphical interface.,,1.3.3  โปรแกรมหมากฮอสไทยท างานบนระบบปฏิบัติการ Windows,3
+t1272,methods,data-communications-and-telemetry,Online two-player operation uses TCP/IP client-server communication to transmit game and chat data.,,two players are done via internet TCP/IP protocol.,3
+t1272,methods,survey-and-user-evaluation,Human testers evaluated the program and reported an average satisfaction score.,,ผลการทดสอบพบว่าผู้ทดสอบให้คะแนนความพึงพอใจเฉลี่ย 4.52 คะแนน,3
+t1272,triz,26,Internal copies of possible game trajectories substitute for an actual second player and allow the computer to choose a move.,Use minimax to simulate every legal move for both sides before selecting the computer's move.,ทดลองเดินหมากหรือฮอสทุกๆตัวและเดินในทุกๆช่องที่สามารถเดินได้ ของทั้ง 2 ฝ่าย เพื่อหา,3
+t1272,triz,24,The server is explicitly used as an intermediary carrier for communication between the players.,Place a server between the two online players to relay their data.,Server จะเป็นตัวกลาง รับ-ส่ง ข้อมูลระหว่างผู้เล่นทั้ง 2 ฝ่าย,3
+t1298,topics,robotics-autonomous-systems,The work centers on designing and controlling an aerial robotic platform for balanced hovering and remote operation.,,"เพื่อออกแบบและพัฒนาการควบคุมเครื่องบินแบบมัลติคอบเตอร์โรบอทเพื่อการท างาน
+ให้มีประสิทธิภาพเป็นการควบคุมด้วยโปรแกรมแมทแลบ",3
+t1298,topics,engineering-technical-education,The project explicitly produces a usage manual and experimental worksheets as guidance for further technical study.,,"การด าเนินงานปริญญานิพนธ์เป็นการจัดท าคู่มือการใช้และการออกแบบใบงานเพื่อใช้การท า
+ลองของมัลติคอบเตอร์อัจฉริยะ 6 ใบพัด เพื่อน าโครงงานปริญญานิพนธ์น าไปใช้เป็นแนวทางใน
+การศึกษาส าหรับผู้ที่ต้องการศึกษาต่อ",3
+t1298,methods,feedback-and-process-control,The multicopter uses PID-based closed-loop stabilization to regulate its airborne attitude.,,4.5  ทดสอบการรักษาเสถียรภาพของมัลติคอบเตอร์อัฉริยะ 6 ใบพัดด้วย PID,3
+t1298,methods,sensing-and-data-acquisition,Accelerometer and gyroscope measurements are filtered and acquired through the microcontroller for stabilization processing.,,"ในการใช้งานเซนเซอร์จ าเป็นต้องมีตัวกรองค่าเซนเซอร์ทั้งสองชนิด เพื่อให้ได้ค่าที่ใกล้เคียงและถูกต้อง 
+โดยรับค่าผ่านไมโครคอนโทรลเลอร์",3
+t1298,methods,mechanical-design-and-prototyping,"The team designed, arranged, assembled, and evaluated the physical six-rotor multicopter structure and its equipment layout.",,"เมื่อได้แบบและขนาดของโครงสร้างหลักแล้วจึงท าการออกแบบจัดวางอุปกรณ์รวมถึงการก าหนด
+ต าแหน่งของอุปกรณ์ต่างๆ ให้เป็นไปตามล าดับขั้นตอนการท างาน",3
+t1298,methods,remote-and-mobile-control,A joystick and wireless router provide remote camera-direction control with real-time viewing.,,"ควบคุมทิศทางการ
+หมุนด้วยจอยสติ๊กโดยใช้เราเตอร์เป็นตัวรับส่งสัญญาณระหว่างกัน จึงควบคุมทิศทางการหมุนของ
+กล้องไอพีคาเมร่าและสามารถดูภาพแบบเรียวไทม์",3
+t1298,triz,23,"Sensor measurements drive closed-loop correction of Roll and Pitch stability, directly matching the Feedback principle.","Use inertial sensors, filtered measurements, and PID control to correct multicopter attitude.","ส่วนของการรักษาเสถียรภาพจ าเป็นต้องใช้เซนเซอร์วัดความเร่งและไจโรสโคป ใน
+การใช้งานเซนเซอร์จ าเป็นต้องมีตัวกรองค่าเซนเซอร์ทั้งสองชนิด",3
+t1298,triz,40,"The selected fiber-reinforced composite provides high strength at low weight, matching the Composite Materials principle.",Use a carbon-fiber composite frame for the six-rotor multicopter.,"โครงสร้างแบบส าเร็จรูป มีแกนทั้ง 6 แกนส าหรับใส่ใบพัด
+ของมัลติคอบเตอร์เป็นคาร์บอนไฟเบอร์หรือเส้นใยคาร์บอนเป็นวัสดุทางวิศวกรรมเทคโนโลยีระดับสูง",3
+t1300,topics,transport-transit-logistics,"The study evaluates freight, handling, warehousing, and delivery activities and their effects on logistics performance in precast-concrete operations.",,ศึกษาปัจจัยของกิจกรรมโลจิสติกส์ในโรงงานผลิตชิ้นส่วนคอนกรีตสำเร็จรูป,3
+t1300,methods,survey-and-user-evaluation,The researchers use questionnaires and stakeholder interviews to collect detailed human-response data about logistics factors.,,เป็นการสำรวจเชิงสัมภาษณ์ เพื่อให้ได้ข้อมูลเชิงลึกจากผู้ประกอบการ ในด้านโลจิสติกส์,3
+t1300,triz,none,The excerpt reports a survey of logistics factors and existing company practices but does not evidence a concrete design decision that clearly implements a TRIZ principle.,,,3
+t1307,topics,industrial-equipment-production,The thesis centers on designing and constructing a specialized machine for producing coal sticks from coal scraps and powder.,,เพื่อออกแบบและสร้างเครื่องขึ้นรูปเศษและผงถ่านหิน,3
+t1307,topics,waste-recycling-valorization,"The machine converts coal scraps and powder into reusable formed coal sticks, making valorization of the residual material its immediate application.",,"ส่วนที่ไม่เป็นแท่งนั้นสามารถนํามาทําการ
+ขึ้นรูปใหม่ได้",3
+t1307,methods,material-handling-machinery,"The system mechanically feeds, roller-compresses, forms, receives, and discharges the coal material through an integrated processing machine.",,"เริ่มจากใส่เศษและผงถ่านหินลงไปที่ชุดเติม
+จากนั้นเศษและผงถ่านหินจะถูกป้อนเข้าไปที่ชุด
+ขึ้นรูปซึ่งจะทําการอัดโดยมีลูกกลิ้งเป็นตัวบดอัด
+ผ่านรูที่แผ่นแม่พิมพ์ขึ้นรูป",3
+t1307,triz,14,"The design employs a curved rotating roller as the mechanism that applies forming pressure, directly matching the curvature principle.",Use a roller to compress coal scraps and powder through holes in a forming die.,"ซึ่งจะทําการอัดโดยมีลูกกลิ้งเป็นตัวบดอัด
+ผ่านรูที่แผ่นแม่พิมพ์ขึ้นรูป",3
+t1307,triz,22,The design turns residual coal material into a useful formed product and permits rejected loose material to be processed again.,"Re-form coal scraps, powder, and initially unformed material into usable coal sticks.","ส่วนที่ไม่เป็นแท่งนั้นสามารถนํามาทําการ
+ขึ้นรูปใหม่ได้",3
+t1307,triz,35,Changing the feedstock moisture is an explicit physical-parameter adjustment intended to improve successful stick formation.,Increase coal moisture from 50% to 60% when low moisture prevents the particles from binding.,วิธีแก้ไขปัญหา : เพิ่มความชื้นให้กับเศษและผงถ่านหินมากขึ้นจาก 50% เป็น 60%,3
+t1315,topics,household-personal-products,"The thesis designs and produces a discrete everyday-use mobile-phone holder without a stronger medical, industrial, or packaging application.",,การผลิตอุปกรณ์ช่วยในการจับโทรศัพท์มือถือ (ไอโฟน 6) ให้มีความสะดวกในการใช้งานมากกว่าชิ้นงานแบบเก่ามีความล้ าหน้าทันสมัย,3
+t1315,methods,plastic-flow-simulation,Moldex3D is used to simulate molten-plastic flow and derive conditions before physical injection.,,ได้ท าการวิเคราะห์ประมวลผลการไหลของพลาสติกด้วยโปรแกรม Moldex3D,3
+t1315,methods,injection-mold-design,The work designs and drafts a three-plate injection mold using CATIA.,,The mold used on this project is three-plate mold.,3
+t1315,methods,injection-mold-fabrication,The methodology explicitly includes constructing the designed plastic injection mold.,,3.5  การสร้างแม่พิมพ์ฉีดพลาสติก,3
+t1315,methods,injection-molding-trials,"Physical injection trials are conducted using simulation-derived parameters, followed by inspection of the molded product.",,ท าการปลดชิ้นงานออกมา และท าการตรวจสอบชิ้นงานว่ามีความสมบูรณ์หรือไม่,3
+t1315,triz,26,The simulated injection is a computational copy used to predict real filling behavior and establish preliminary molding conditions.,Model the injection process in Moldex3D before performing the physical molding trial.,ช่วยให้สามารถจ าลองสถานการณ์ฉีดจริงการไหลของพลาสติก,3
+t1315,triz,35,The material condition is deliberately changed through controlled temperature and moisture reduction before molding.,Pre-dry the ABS pellets at 180–200 °C for approximately two hours to remove moisture.,เครื่องอบพลาสติกเพื่อไล่ความชื้นที่อยู่ในเม็ดพลาสติกที่อุณหภูมิ 180-200 ºC ประมาณ 2 ชั่วโมง,3
+t1329,topics,concrete-masonry-materials,The thesis develops and assesses a cast mortar-based masonry block through compressive-strength testing.,,"ภายหลังจากขั้นตอนการออกแบบบล็อกขวดแก้ว ได้ผลิตบล็อกขวดแก้วซึ่งมีขนาด  
+กว้าง x ยาว x สูง เท่ากับ 14 x 26 x 19 ซม.",3
+t1329,topics,waste-recycling-valorization,Waste diversion is central because discarded glass bottles are deliberately reused as constituents of a useful building block.,,เพื่อศึกษำควำมเป็นไปได้ในกำรผลิตบล็อกแก้วจำกขวดเหลือใช้,3
+t1329,methods,cementitious-material-processing,"The method specifies mortar proportions, casting, water curing, and steel reinforcement for a cement-based block.",,"โดยใช้สัดส่วนโดยน้ าหนักของซีเมนต์ต่อทรายเท่ากับ 1:2.75 
+และใช้อัตราส่วนน้ าต่อปูนซีเมนต์เท่ากับ 0.50 โดยปริมาตร แล้วน าไปบ่มน้ าเป็นเวลา 3, 7 และ14 
+วัน",3
+t1329,methods,mechanical-property-testing,Mortar specimens and finished blocks undergo experimental compressive-strength measurement.,,"จากนั้นน าไปทดสอบก าลังอัดที่
+อายุบ่ม  3 และ 7 วัน ได้ผลการทดสอบดังแสดงในตารางที่ 4-2 และภาพที่ 4-2",3
+t1329,triz,22,"The design turns a waste stream into a useful construction product, directly matching blessing in disguise.",Use discarded soda-glass bottles as inputs to construction blocks.,"ได้แนวทำงในกำรน ำขวดแก้วเหลือใช้มำผลิตเป็นบล็อกแก้ว เพื่อลดปัญหำขยะและประหยัด
+พลังงำน",3
+t1329,triz,40,"The block is a hybrid material system whose distinct constituents provide form, reuse value, and structural capacity.","Combine mortar, reused glass bottles, and round-steel reinforcement in one masonry block.","and reinforced with round steel with the diameter       
+6 mm.",3
+t1333,topics,manufacturing-productivity-quality,The study applies defect inspection and quality-control procedures to repaired aircraft-engine parts and aircraft structures.,,1.4.2 เพื่อเป็นตัวอย่างกรณีศึกษา ระบบการทำงาน ระบบควบคุมคุณภาพอากาศยาน,3
+t1333,topics,engineering-technical-education,The documented aircraft NDT cases are explicitly intended as instructional examples for a technical inspection course.,,"1.4.1 เพื่อเป็นตัวอย่างกรณีศึกษาในวิชาการตรวจสอบแบบไม่ทำลายสภาพสำหรับงานด้าน
+อากาศยาน",3
+t1333,methods,maintenance-reliability-and-quality,"The work uses standardized nondestructive inspection, defect recording, and crack marking to support aircraft maintenance and quality assurance.",,"เมื่อตรวจสอบเสร็จสิ้นแล้วจะต้องบันทึกผลและระบุตำแหน่งจุดบกพร่องที่ตรวจพบบน
+ชิ้นงานจากนั้นจึงดำเนินการส่งชิ้นงานคืนฝ่ายซ่อมบำรุงดำเนินการต่อไป",3
+t1333,methods,sensing-and-data-acquisition,The eddy-current inspection method calibrates an instrument and probe against an aluminium reference before acquiring surface-condition indications.,,"2. ปรับเทียบเครื่องมือกับแผ่นเทียบ
+มาตรฐาน 
+ตามกรรมวิธีในบทที่ 3 ตั้งแต่หน้า 37-39",3
+t1333,triz,3,"Restricting penetrant inspection and cleaning to the repaired weld gives the critical local region specialized treatment, matching Local quality.",Inspect only the locally repaired TIG-weld region rather than treating the entire component uniformly.,"กรรมวิธีทดสอบ : ตรวจสอบเฉพาะจุดที่รับการซ่อมด้วยกระบวนการเชื่อม TIG ด้วยกรรมวิธีสาร
+แทรกซึม (Spot Fluorescent Penetrant Inspection)",3
+t1333,triz,28,"The design substitutes electromagnetic sensing for a destructive or mechanically invasive condition check, matching Mechanics substitution.",Use high-frequency eddy-current inspection to assess aluminium aircraft structures nondestructively.,1.2.2 เพื่อศึกษาการตรวจสอบโดยไม่ทำลายสภาพด้วยกรรมวิธีกระแสไหลวนชนิดความถี่สูง,3
+t1333,triz,32,Making cracks visibly contrast through a fluorescent color indication directly matches Color changes.,Use fluorescent penetrant and black light so defects appear as green-yellow indications.,"รอยบกพร่องจะปรากฏรอยสีเขียวเหลือง และทำการบันทึกรอยบกพร่องบน
+ชิ้นงานเพื่อรอวิเคราะห์ต่อไป",3
+t1343,topics,pollution-exposure-control,The thesis measures hazardous airborne wood-dust concentrations and assesses occupational exposure in a woodworking laboratory.,,"ปริมาณฝุ่นที่วัดได้มีความอันตรายต่อ
+ผู้ปฏิบัติงานภายในห้องปฏิบัติงานเครื่องจักรกลงานไม้",3
+t1343,methods,sensing-and-data-acquisition,The work acquires environmental dust measurements by drawing sampled air through an adhesive capture strip and quantifying the collected dust.,,"เป็นแถบกาวสีขาวเพื่อจับยึดฝุ่นจากอากาศที่ดูดผ่านเข้ามาให้เกาะติดกับแถบกาว แล้วหาน ้าหนักฝุ่น
+จากปริมาณฝุ่นที่ติดบนแถบกาว",3
+t1343,methods,mechanical-design-and-prototyping,"A portable physical dust-measuring prototype was designed, dimensioned, fabricated, and assembled from a housing, duct, fan, and adhesive strip.",,"การสร้างเครื่องวัดฝุ่นที่สร้างขึ้นเป็นเครื่องวัดปริมาณฝุ่นอย่างง่ายและมีจุดประสงค์
+เพื่อให้เครื่องวัดปริมาณฝุ่นมีขนาดที่พกพาสะดวกและสามารถน าไปใช้งานได้ง่าย",3
+t1343,triz,32,The concrete measurement design uses changes in visible color intensity as a colorimetric indicator of dust quantity.,Convert dust deposited on an adhesive strip into a ten-level color-intensity scale for visual dust-quantity comparison.,สร้างแถบสีโดยแบ่งแถบสีออกเป็น 10 ระดับ ตั้งแต่ระดับ 0 ถึงระดับ 45,3
+t1354,topics,automotive-vehicle-systems,"The thesis rehabilitates, develops, and performance-tests a vehicle and its vehicle-specific frame, wheels, powertrain, and steering systems.",,The project team had an idea to rehabilitate and develop special amphibious transport vehicle as the prototype.,3
+t1354,methods,maintenance-reliability-and-quality,"The work uses condition inspection, repair, and replacement of damaged or missing vehicle components to restore operation.",,"ท าการซ่อมแซมในส่วนสามารถซ่อมแซมได้ รวมไปถึงการเปลี่ยนแปลงชิ้นส่วนทดแทนส่วน
+ที่ช ารุดหรือสูญหายไป เป็นต้น",3
+t1354,methods,mechanical-design-and-prototyping,The approach combines restoration with designing and constructing improved mechanical sections of a physical prototype.,,"จะท้าการพัฒนาในส่วนที่จะท้าการออกแบบและสร้างเพื่อให้มีประสิทธิภาพที่
+สูงขึ้น",3
+t1354,methods,mechanical-property-testing,"Repeated functional performance tests evaluate the vehicle's movement over concrete, mud, a 45-degree slope, and water.",,"4.2.2.1  ทดสอบการวิ่งบนพื้นที่คอนกรีต 
+               4.2.2.2  ทดสอบการวิ่งบนพื้นที่ดินเลน 
+               4.2.2.3  ทดสอบการวิ่งบนพื้นที่ลาดเอียง 45 องศา 
+               4.2.2.4  ทดสอบการวิ่งในน้ า",3
+t1354,methods,fluid-power-actuation,"The vehicle employs hydraulic components within its power-transmission system, including a hydraulic pump and hoses.",,"1. 
+ปั๊มไฮดรอลิกส์ 
+-ชิ้นส่วนและ
+อุปกรณ์ยังอยู่ครบ 
+-ไม่มีการสูญหาย
+ชิ้นส่วนยังใช้งานได้",3
+t1354,triz,29,The concrete use of pressurized-liquid components to transmit vehicle power matches Pneumatics and hydraulics.,Use a hydraulic pump and hydraulic hoses in the vehicle's power-transmission assembly.,"2. 
+สายไฮดรอลิกส์ 
+-อยู่ในสภาพช้ารุด -เกิดจากการใช้งาน
+หนัก 
+-ถ้าเปลี่ยนสายก็
+สามารถใช้งาน
+ต่อไปได้",3
+t1354,triz,30,"Applying a protective surface coating isolates the vehicle structure from corrosion, matching Flexible shells and thin films.",Coat the restored vehicle surfaces to prevent rust.,"หลังจากนั้นจะท้าการตกแต่ง
+และเคลือบผิวเพื่อป้องกันสนิมและความสวยงามต่อไป",3
+t1356,topics,agriculture-cultivation-irrigation,The system directly supports hydroponic crop cultivation by controlling delivery of nutrient solutions needed for plant growth.,,1.2.5 เพื่อสร้างเครื่องควบคุมความเข้มข้นของสารละลายในพืชไร้ดิน,3
+t1356,methods,feedback-and-process-control,An EC sensor closes the control loop by triggering automatic nutrient dosing until the measured concentration reaches its setpoint.,,"เมื่อค่าไม่ได้ตามที่ก าหนดไว้ เครื่องจะปล่อยสารละลาย 
+A สารละลาย B โดยอัตโนมัติจนกว่าจะได้ค่าตามที่ก าหนดไว้",3
+t1356,methods,remote-and-mobile-control,The hydroponic system is started remotely through a web interface using a smartphone.,,"ทดสอบการท างานสั่งจาก http://www.hydrosmartfarm.890m.com จาก Raspberry Pi Web 
+ไปยัง Arduino Control โดยใช้ โทรศัพท์มือถือในระบบ SmartPhone เพื่อเริ่มการท างานของระบบ",3
+t1356,methods,data-communications-and-telemetry,An nRF24L01 wireless link transmits measurements and commands between the Arduino controller and Raspberry Pi server.,,"และท าการส่งข้อมูลต่างๆผ่าน RF24L01 ที่ 2.4 GHz ไปยัง 
+Raspberry Pi",3
+t1356,methods,environmental-and-fluid-processing,The system performs controlled nutrient-fluid dosing and mixing for hydroponic cultivation.,,"จากนั้น dosing pump จะปล่อยสารละลาย A และสารละลาย B ลงถังเพื่อเป็นการผสมกัน
+จนเป็นสารอาหารที่พืชต้องการ",3
+t1356,triz,23,This is explicit feedback: the measured EC value drives corrective nutrient dosing whenever concentration falls below the setpoint.,Use the EC sensor measurement to command dosing pumps to add solutions A and B automatically until the target concentration is restored.,"เมื่อค่าความเข้มข้นของสารละลายต ่า
+กว่าค่าที่ก าหนดไว้ระบบท าจะการจ่ายสารละลาย A  และ B เข้าระบบอัตโนมัติ",3
+t1376,topics,manufacturing-productivity-quality,The machine's primary application is faster inspection and quality checking of liquid quantity in packaged products.,,1.2.4 เพื่อลดเวลาในการตรวจสอบ,3
+t1376,topics,industrial-automation-handling,The work implements fixed factory automation that conveys bottles and coordinates their weighing and handling.,,เพื่อล ำเลียงขวดน ำเข้ำสู้ชุดโหลดเซลล์,3
+t1376,methods,plc-and-ladder-control,A PLC programmed in ladder-diagram language sequences and controls the machine.,,"ควบคุมการท างานโดยใช้โปรแกรมเมเบิลลอจิกคอนโทรลเลอร์ ซึ่งใช้การเขียนโปรแกรม
+เป็นภาษาแลดเดอร์ไดอะแกรม (Ladder Diagram)",3
+t1376,methods,sensing-and-data-acquisition,A load cell measures product weight and a display presents the corresponding measurement.,,โหลดเซลล์ เป็นเซนเซอร์ที่ใช้ในการชั่งน้ าหนัก ซึ่งติดตั้งอยู่ใต้แผ่นอลูมิเนียม,3
+t1376,methods,material-handling-machinery,Two conveyors transport bottles into the load-cell weighing assembly as part of the processing station.,,"ควบคุมกำรท ำงำนของ คอนเวเยอร์ 1 (Y001) และ คอนเวเยอร์ 2 (Y003) เพื่อ
+ล ำเลียงขวดน ำไปยังชุดชั่งน ำหนัก",3
+t1376,methods,fluid-power-actuation,"Pneumatic cylinders and solenoid valves are used to stop, release, and move bottles.",,"กระบอกลม เป็นตัวเคลื่อนที่ไปกลับและกั้นขวด เราจึงน ามาใช้แทนเสมือน
+สวิตช์ในการเปิดปิดการปล่อยผลิตภัณฑ์",3
+t1376,triz,5,"This consolidates weighing, conveying, and sorting functions within a coordinated machine.","Integrate the load cell, solenoid valves, piston, and motors into one automatic inspection and sorting machine.","The Monitors the amount of liquid inside the packaging and sorting machine that 
+we designed and created is a machine that consist of load cell, solenoid valve, 
+piston, and motor.",3
+t1376,triz,11,The emergency stop is a prepared safety measure that limits harm if normal operation becomes unsafe.,Provide a dedicated emergency-stop push button in the station's control system.,"Push Button Switch 
+S11 
+Emergency Stop 
+X000",3
+t1376,triz,29,The machine deliberately uses pressurized-air actuators for bottle diversion and movement.,Use pneumatic cylinders controlled by solenoid valves to gate and reposition bottles.,"โซลินอยด์วาล์ว (Solenoid Valve) คือ อุปกรณ์นิวเมติกส์ (Pneumatics) ที่ท างานโดย
+ใช้ไฟฟ้าท าหน้าที่เปลี่ยนทิศทางของลม",3
+t1378,topics,metals-surface-engineering,"The thesis modifies and evaluates a metallic surface through alkaline copper electroplating, directly meeting the coating and surface-engineering criteria.",,1.3.1  ชุบเคลือบทองแดงด้วยสารละลายแบบด่าง,3
+t1378,methods,material-characterization,Microscopy is used to characterize copper coating thickness at multiple locations on each specimen.,,"โดยวัด
+ชิ้นงานทั้ง 4 ด้าน ด้านละ 3 จุดเพื่อหาค่าเฉลี่ยความหนาของชั้นผิวเคลือบทองแดงแบบด่าง",3
+t1378,triz,1,The explicitly staged process matches Segmentation by separating the workflow into three functional sections supporting reliable coating results.,"Divide the plating experiment into specimen preparation, pre-plating cleaning, and plating-test stages.","จึงสามารถแบ่งกระบวนการทดลองออกเป็น 3 ส่วน คือส่วนที่เตรียมชิ้นงานชุบ ส่วนการท า
+ความสะอาดชิ้นงานก่อนการชุบ และส่วนที่ท าการทดสอบการชุบ",3
+t1378,triz,10,Acid cleaning is a preliminary surface-preparation action performed in advance to improve the subsequent plating operation.,Clean the steel specimens in hydrochloric acid before electroplating.,"น าชิ้นงานไปแช่ในสารละลาย กรดไฮโดรคลอริก(กรดเกลือ) มีความเข้มข้น12โมล 
+เป็นเวลา 5 นาที",3
+t1393,topics,industrial-equipment-production,The thesis centers on constructing a specialized production machine that fabricates three-dimensional plastic parts.,,โครงงานปริญญานิพนธ์นี้เป็นการออกแบบสร้างเครื่องพิมพ์ 3 มิติ (3D Printer),3
+t1393,methods,mechanical-design-and-prototyping,"The printer frame and components were CAD-designed, physically assembled, and evaluated through 3D-printing trials.",,"ในส่วนของโครงเครื่องพิมพ์สามมิติท าการออกแบบเครื่องพิมพ์โดยใช้โปรแกรมโซลิด
+เวิร์ค (Solid Works)",3
+t1393,methods,motor-motion-and-positioning,"The machine uses stepper motors to provide positioning motion along its X, Y, and Z axes.",,"3.3.2 ในส่วนของสเตปปิ้งมอเตอร์ที่ใช้ในการควบคุมแกน X, Y, Z",3
+t1393,methods,feedback-and-process-control,Closed-loop PID control is explicitly used to regulate nozzle temperature.,,1.3.4 ควบคุมอุณหภูมิของหัวฉีดด้วย PID,3
+t1393,methods,embedded-machine-automation,Arduino-compatible controller hardware and Marlin firmware coordinate the automated printer operation.,,"จะใช้โปรแกรม Arduino software
+ในการอัพโหลดเฟิร์มแวร์เข้าไปในบอร์ด",3
+t1393,triz,23,PID introduces closed-loop feedback so the nozzle maintains the temperature required for reliable PLA forming.,Use PID control to regulate nozzle temperature.,1.3.4 ควบคุมอุณหภูมิของหัวฉีดด้วย PID,3
+t1393,triz,24,Cura and G-Code form an intermediary software/protocol layer between the CAD model and the physical printer.,Use Cura to translate STL/OBJ models into G-Code before sending them to the printer.,"จากนั้นใช้โปรแกรมคูล่า (Cura) เพื่อเปิดไฟล์งานใน
+รูปแบบของไฟล์ .STL และ .OBJ มาแปลงเป็นรหัส G หรือ G-Code",3
+t1393,triz,36,The printer functionally exploits the melting and subsequent solidification of PLA to create a three-dimensional object.,Heat and melt PLA so it can be deposited and formed into the specified part.,"สามารถควบคุมอุณหภูมิในการขึ้นรูปชิ้นงาน
+และหลอมละลายพลาสติกชนิดพีเอลเอ (PLA) เพื่อใช้ในการขึ้นรูปได้",3
+t1406,topics,automotive-vehicle-systems,The thesis designs and strengthens vehicle-specific towing hardware for a truck trailer.,,ออกแบบก้านลากสำหรับหางพ่วง 3 เพลา สำหรับรถบรรทุก 360 แรงม้า 2 เพลา,3
+t1406,methods,engineering-modeling-and-simulation,Finite-element structural simulation is used to analyze drawbar strength under multiple pulling directions.,,"ปริญญานิพนธ์นี้ได้ประยุกต์ระเบียบวิธีไฟไนต์เอลิเมนต์ (Finite Element Analysis) ในการ
+จ้าลองการทดสอบความแข็งแรงของก้านลากรถพ่วงเมื่อได้รับแรงดึงไปทางด้านขวา",3
+t1406,methods,mechanical-design-and-prototyping,The work uses CAD-led three-dimensional modeling and redesign of a mechanical vehicle component.,,"สร้างแบบจำลองก้านลากจากโปรแกรม SolidWorks โดยการสร้างชิ้นงาน 3 มิติเป็น
+ชิ้นงานมาตรฐาน ดังภาพที่ 3-3",3
+t1406,methods,experimental-and-statistical-analysis,The design variables are evaluated through full-factorial and two-level factorial designs followed by response optimization.,,"โดยใช้วิธีออกแบบการทดลองด้วยแฟคทอเรียล
+แบบสองระดับ (2k Factorial Design) และใช้ Minitab's Response Optimizer เพื่อออกแบบก้าน
+ลากที่มีประสิทธิภาพที่ดีที่สุด",3
+t1406,triz,1,"The design problem is segmented into two distinct stages, first selecting material and then optimizing dimensions for low weight and retained strength.",Split the drawbar-design workflow into material selection followed by dimensional optimization.,"The drawbar 
+design was divided into 2 steps; first was the material selection in order to strengthen 
+the drawbar and limited drawbar’s weight by applying full factorial design method.",3
+t1406,triz,26,A computational copy of the drawbar replaces repeated costly and time-consuming physical prototypes during design search.,Use finite-element models instead of repeatedly building physical drawbars for strength testing.,"โดยไม่จ้าเป็นต้องสร้างก้านลากขึ้นมาทดสอบความแข็งแรงหลายครั้ง
+เพื่อค้นหาแบบก้านลากที่ดีที่สุดตามจุดประสงค์ ซึ่งจะท้าให้เสียทั้งเวลาและต้นทุนไปโดยเปล่า
+ประโยชน์",3
+t1424,topics,industrial-automation-handling,"The thesis develops mechanized conveying equipment for moving boxes and other products, directly meeting the fixed industrial-handling criterion.",,ออกแบบเครื่องล าเลียงผลิตภัณฑ์แบบปรับระยะความยาวตามการใช้งานที่มีประสิทธิ,3
+t1424,methods,material-handling-machinery,"The central engineering method is the design of an adjustable belt conveyor, which is explicitly included as material-handling machinery.",,โครงสร้างชุดสายพาน ชุดไฮดรอลิก  มอเตอร์ขับสายพาน การออกแบบรูปร่าง ขนาดของชิ้นส่วนและ,3
+t1424,methods,engineering-modeling-and-simulation,Finite-element software is used to simulate structural loading and determine stress and design safety.,,"เป็นผลวิเคราะห์ที่ได้จากโปรแกรม SolidWorks โดยน าชิ้นงานมาวิเคราะห์แรงที่กระท า
+กับชิ้นงานด้วยกระบวนการทางไฟไนต์เอลิเมนต์",3
+t1424,methods,fluid-power-actuation,A hydraulic system supplies the actuation that changes the conveyor's transfer angle.,,สามารถปรับมุมขนถ่ายได้สูงสุด 30 องศาโดยใช้ระบบไฮโดรลิก,3
+t1424,triz,7,The retractable telescoping arrangement directly matches the Nested doll principle.,Use a telescopic conveyor structure whose working length extends from 5 to 15 meters.,This project aimed to design and develop a telescopic conveyor.,3
+t1424,triz,15,"Adjustable length and angle make the machine's geometry adaptable, directly matching Dynamics.",Make both conveyor length and inclination adjustable for different operating conditions.,"The length could be adjusted from 
+5 – 15 meter with 0 – 30˚ from the ground.",3
+t1424,triz,29,Hydraulic actuation in place of a purely solid mechanical adjustment directly matches Pneumatics and hydraulics.,Use hydraulic power to change the conveyor's transfer inclination through 0–30 degrees.,"เครื่องล าเลียงผลิตภัณฑ์แบบปรับระยะความยาวตามการใช้งาน ใช้ชุดไฮดรอลิก ในการส่ง
+ก าลังการปรับเปลี่ยนองศาในการขนถ่ายตั้งแต่ (0-30 องศา)",3
+t1437,topics,transport-transit-logistics,"The system directly supports freight shipping operations, including cargo pickup scheduling and transportation-cost calculation.",,the system is able to remind us the time schedule for picking up the cargo and calculating shipping cost.,3
+t1437,methods,database-and-web-systems,"The thesis develops a database-backed website that records, retrieves, updates, reports, and processes shipping data.",,ข้อมูลใบ.Control.Form.ท าการตรวจสอบหากข้อมูลถูกต้องจะบันทึกลงในระบบฐานข้อมูล        และออกรายงาน,3
+t1437,methods,authentication-and-access-control,The system authenticates users with credentials and exposes information according to assigned user permissions.,,"กรอก Username และ Password เสร็จแล้วกดปุ่ม Login เมื่อใส่รหัสผ่านถูกต้องจะ
+แสดงข้อมูลทั้งหมดตามสิทธิ์การเข้าใช้งาน",3
+t1437,methods,survey-and-user-evaluation,Users evaluated the completed system through a satisfaction questionnaire reported with descriptive statistics.,,"จากการท าแบบสอบถามความพึงพอใจในการใช้ระบบในการใช้งาน
+ระบบโดยภาพรวมอยู่ในระดับพึงพอใจมาก (𝑥̅.=.4.00, S.D..=.0.47)",3
+t1437,methods,process-improvement-and-work-study,The work analyzes the existing and redesigned workflows to reduce operating steps and improve speed and efficiency.,,"3.1..การวิเคราะห์ระบบงานเดิม 
+ 
+3.2..การวิเคราะห์ระบบงานใหม่",3
+t1437,triz,1,Separating the system into role-specific operational parts matches Segmentation.,Divide system access and workflow responsibilities among five distinct user-role groups.,แบ่งประเภทของผู้ใช้งานออกเป็น 5 ประเภท.ดังต่อไปนี้,3
+t1437,triz,11,"The advance scheduling alerts act as a prepared safeguard against missed pickup events, matching Beforehand cushioning.",Provide calendar and message alerts in advance of scheduled cargo pickups.,โดยมีปฏิทินแจ้งเตือนก าหนดการรับสินค้า,3
+t1437,triz,32,Encoding schedule status through visibly different colors directly matches Color changes.,Use red and blue calendar bars to distinguish upcoming alerts from alerts whose scheduled time has passed.,"สีแดงจะหมายถึง.การแจ้งเตือนที่ยังไม่ถึง
+ก าหนดการตามวันที่.และเวลาที่ได้ก าหนดไว้.สีน ้าเงินจะหมายถึง.การแจ้งเตือนก าหนดการที่ได้
+ผ่านวันที่ก าหนด.และเวลาแจ้งเตือนไปแล้ว",3
+t1455,topics,waste-recycling-valorization,The machine preprocesses waste paper into pulp suitable for further conversion and is intended to add value to recyclable waste.,,"กระดาษที่ปั่นออกมามีความละเอียด 3 – 4 มิลลิเมตร สามารถเตรียมขึ้นรูปเพื่อน าไป  
+แปรรูปได้เลย",3
+t1455,methods,material-handling-machinery,The work constructs mechanical processing equipment whose motor-driven blades cut and pulp physical paper feedstock.,,"แต่ละแฉกจะมีด้านคม 1 ข้าง เพื่อให้เกิดการตัด
+ของกระดาษได้ง่ายขึ้น",3
+t1455,methods,plc-and-ladder-control,A PLC sequences water dispensing and motor operation through connected relays and an inverter.,,"PLC ประมวลผลในการจ่ายการจ่ายน ้า
+ปั๊มน ้าท าการจ่ายน ้าตามที่ก าหนด",3
+t1455,methods,sensing-and-data-acquisition,A load cell acquires paper-weight measurements and transmits them to the PLC.,,"โหลดเซลล์ (Load cell) รับค่าน ้าหนักกระดาษ
+
+   4.1.1.4  โหลดเซลล์ (Load cell) สั่งค่าไปยัง PLC",3
+t1455,triz,22,The design turns spent process water into a reusable resource instead of discarding it.,Circulate the used process water back through a pump for reuse.,"The used water was circulated for new use with pump 
+system.",3
+t1455,triz,28,"Electronic speed control substitutes for a bulky mechanical pulley arrangement, saving space and improving convenience.",Replace the space-consuming mechanical pulley speed reduction with an electronic inverter motor controller.,"การทดรอบมอเตอร์ด้วยมู่เลย์กินขนาดพื้นที่เกินไป แก้ไขโดยการใช้อุปกรณ์           
+อินเวอเตอร์เป็นตัวควบคุมความเร็วรอบของมอเตอร์ ช่วยให้ประหยัดพื้นที่และสะดวกในการท างาน
+มากขึ้น",3
+t1455,triz,15,Making motor direction reversible gives the machine an adjustable response to blade jams.,Configure the motor to reverse direction when paper jams at the blade.,"กระดาษติดที่ใบมีดขณะปั่นจึงท าให้ใบมีดปั่นต่อไม่ได้ แก้ไขโดยการตั้งค่ามอเตอร์
+ใหม่ให้สามารถหมุนกลับทิศทางได้",3
+t1471,topics,academic-learning-administration,The study supports university enrollment and curriculum administration by identifying prospective students' demand and decision factors.,,เพื่อน ามาใช้ในการพัฒนาหลักสูตร โดยการส ารวจนั้นระดับความคลาดเคลื่อนที่ยอมรับได้,3
+t1471,methods,survey-and-user-evaluation,"The researchers sampled prospective students, collected questionnaire responses, and evaluated their opinions using descriptive statistics.",,"The questionnaires were distributed to all samples and collected for the data 
+analysis.",3
+t1471,triz,none,No concrete engineering design decision in the excerpt clearly instantiates a TRIZ inventive principle; the work is a descriptive questionnaire study.,,,3
+t1500,topics,media-broadcast-signage,"The system displays public-relations information, student work, and broadcast content in an exhibition setting, directly meeting the electronic-signage and television-delivery criteria.",,"เพื่อใช้เป็นสื่อกลำงในกำรสื่อสำรหรือประชำสัมพันธ์ข้อมูลข่ำวสำรต่ำง ๆ ให้กับทุกภำคส่วนที่
+เกี่ยวข้องกับงำนสัมมนำหรือนิทรรศกำรในแต่ละครั้ง",3
+t1500,methods,data-communications-and-telemetry,"The work evaluates technologies for transmitting video and audio over a 140-m wired link, satisfying the video-transmission and range-testing criteria.",,การวิเคราะห์ข้อมูลเพื่อเลือกรูปแบบการส่งสัญญาณภาพและเสียงในระยะ 140 เมตร,3
+t1500,methods,mechanical-design-and-prototyping,"The supporting structure was designed using SolidWorks and physically constructed and installed, meeting the CAD-led physical-prototype criteria.",,3.1.6  ศึกษาการเขียนแบบด้วยโปรแกรมเขียนแบบ Solidworks,3
+t1500,methods,survey-and-user-evaluation,"A satisfaction assessment collected human-response data from 50 personnel, directly meeting the user-evaluation criteria.",,"And for the last part of the satisfaction assessment from 50 
+personnel, the result showed the work and the display obtained 4.09, for the beauty 4.",3
+t1500,methods,maintenance-reliability-and-quality,"The completed display underwent repeated operational condition inspection to detect irregularities, meeting the equipment reliability and inspection criteria.",,"by turning it 
+on for use 8-9 hours per day for five days and observing its irregularity which might occur from 
+the work of this TV every hour.  It found no irregularity.",3
+t1500,triz,1,Dividing the overall display into nine screen modules is a concrete sectional architecture matching Segmentation.,Construct the enlarged display from nine separate 55-inch LED screen modules arranged in a 3×3 grid.,"The construction process of this TV was the use of 9 55-inch LED screens to connect 
+in 3x3 form and controlled the result display as one screen.",3
+t1500,triz,5,Bringing identical adjacent screens together into one coordinated display directly matches Merging.,Consolidate nine adjacent LED screens so that they present one enlarged image.,"The construction process of this TV was the use of 9 55-inch LED screens to connect 
+in 3x3 form and controlled the result display as one screen.",3
+t1500,triz,24,"The controller functions as a go-between module that converts one source image into coordinated outputs, matching Intermediary.",Use a Video Wall Controller between the source and the nine displays to split and coordinate the image signal.,1.2.2  เพื่อศึกษำโครงสร้ำงและระบบกำรท ำงำนของ Video Wall Controller,3
+t1502,topics,academic-learning-administration,"The website serves an educational department by distributing institutional, curriculum, research, staff, activity, and student-service information.",,เว็บไซต์มีเนื้อหาที่ประกอบไปด้วยข้อมูลที่ส าคัญของภาควิชา,3
+t1502,methods,database-and-web-systems,The thesis develops a WordPress content-management website backed by a MySQL database with information-management operations.,,"เทคโนโลยีวิศวกรรมอิเล็กทรอนิกส์ได้พัฒนาด้วย WordPress และ Plugins ต่างๆ ร่วมกับการใช้งาน
+ฐานข้อมูล MySQL",3
+t1502,methods,authentication-and-access-control,The system explicitly implements three user roles with different permissions and administrator-controlled privilege assignment.,,สามารถเพิ่ม/แก้ไข/ลบ ผู้ใช้งาน และก าหนดสิทธิของผู้ใช้งานได้,3
+t1502,methods,survey-and-user-evaluation,The completed website was evaluated through satisfaction feedback from eight actual users and reported with a mean score.,,"จากการส ารวจ
+ความพึงพอใจของผู้ใช้งานจริง 8 คน พบว่าได้รับ คะแนนเฉลี่ยโดยรวม 4.38 ซึ่งอยู่ในเกณฑ์ดี",3
+t1502,triz,3,This is Local quality because each user class receives functions and access conditions tailored to its responsibilities instead of uniform system-wide privileges.,"Assign different website capabilities and permissions to general users, faculty, and administrators.","การท างานของเว็บไซต์ได้มีการแบ่งผู้ใช้งานเป็น 3 ระดับ คือ ผู้ใช้งานทั่วไปที่เข้ามาเยี่ยมชม
+เว็บไซต์",3
+t1503,topics,food-processing-service,"The machine directly prepares fried food and reduces the oil remaining in it, satisfying the food-processing machinery criteria.",,เพื่อศึกษาวิธีการทอดและลดปริมาณน ้ามันที่อยู่ในอาหารประเภททอด,3
+t1503,methods,material-handling-machinery,The physical machine processes food by moving and rotating a sieve to remove residual oil.,,ใช้มอเตอร์กระแสตรงเป็นตัวหมุนตะแกรงสลัดน ้ามัน,3
+t1503,methods,embedded-machine-automation,A PIC16F887 microcontroller sequences and coordinates the machine's automatic operations.,,ใช้ไมโครคอนโทรลเลอร์ในการควบคุมการท างานของเครื่อง,3
+t1503,methods,feedback-and-process-control,"A thermocouple supplies temperature measurements to a microcontroller that commands the heater, forming a temperature-regulation loop.",,"ไมโครคอนโทรลเลอร์ตัวที่ 2 รับค่าจากเทอร์โมคัปเปิล และส่งค่าไปยังวงจรขับฮีตเตอร์สั่งให้ฮีตเตอร์
+ท าความร้อน แสดงดังภาพที่ 3-1",3
+t1503,methods,thermal-processing-and-cooling,"Frying is performed as a controlled-temperature heating process, with trials conducted up to a specified 170°C setpoint.",,เครื่องสามารถท าให้น ้ามันมีอุณหภูมิได้สูงสุดที่ 170 องศาเซลเซียส ตามที่ตั้งค่าไว้,3
+t1503,triz,5,Integrating two adjacent food-processing steps into a single machine directly matches Merging.,Combine frying and oil-discarding operations in one semi-automatic machine.,This project had an idea to construct a semi-automatic frying and oil-discarding machine.,3
+t1503,triz,15,"Adjustable temperature and time let the machine's operating characteristics be adapted to the frying task, matching Dynamics.",Make the frying temperature and processing duration user-settable.,with the frying temperature and time could be set.,3
+t1503,triz,23,"The sensed temperature is fed to the controller for corrective heater operation, directly matching Feedback.",Use thermocouple measurements as input to a microcontroller that commands the heater.,"ไมโครคอนโทรลเลอร์ตัวที่ 2 รับค่าจากเทอร์โมคัปเปิล และส่งค่าไปยังวงจรขับฮีตเตอร์สั่งให้ฮีตเตอร์
+ท าความร้อน แสดงดังภาพที่ 3-1",3
+t1512,topics,industrial-equipment-production,The thesis centers on designing and building specialized production tooling—a progressive die—for manufacturing coffee spoons.,,เพื่อออกแบบและสร้างแม่พิมพ์แบบต่อเนื่องส าหรับผลิตช้อนกาแฟ,3
+t1512,methods,sheet-metal-die-engineering,"It designs, fabricates, and physically trials a progressive die and strip layout for staged sheet-metal stamping.",,ใช้แม่พิมพ์แบบต่อเนื่อง (Progressive Die) ในการปั๊มขึ้นรูปชิ้นงาน,3
+t1512,triz,5,The progressive die merges multiple individual dies into a single tool that performs successive operations.,Consolidate several separate stamping dies and operations into one progressive die.,"การน าเอาแม่พิมพ์เดี่ยว ๆ 
+หลายตัวมารวมกันในแม่พิมพ์เดียว",3
+t1543,topics,industrial-equipment-production,The thesis centers on constructing and evaluating a specialized machine for producing mixed poster colors.,,1.2.6  เพื่อสร้างเครื่องผสมสีโปสเตอร์อัตโนมัติ,3
+t1543,methods,material-handling-machinery,"The machine meters, dispenses, mixes, and cleans during the physical processing of poster colors.",,"ทดสอบการผสมสีตามอัตราส่วนที่ได้ก าหนดไว้ ทดสอบเวลาที่เหมาะสมในการปั่นผสมสี
+โปสเตอร์ ทดสอบปริมาตรของผสมสีโปสเตอร์ที่ได้ผสมในแต่ละครั้ง ทดสอบจับเวลาในการผสม
+สีโปสเตอร์ในแต่ละครั้ง และทดสอบปริมาณน ้าในการล้างหัวสี",3
+t1543,methods,embedded-machine-automation,A microcontroller stores commands and sequences the solenoid valves that dispense each color.,,"โดยท าการก าหนดโค๊ดค าสั่งไว้ในไมโครคอนโทรเลอร์และท าการป้อนโค๊ดเพื่อสั่งให้
+ไมโครคอนโทรเลอร์สั่งให้โซลินอยด์วาล์วท าการฟีดสีออกมาทีละสี",3
+t1543,methods,sensing-and-data-acquisition,A load cell measures the weight of each dispensed color for quantity determination.,,ค่าน ้าหนักที่ได้จะได้จากโหลดเซลล์ โดยสีจะเปิดตามล าดับ และจะเปิดทีละสี,3
+t1543,methods,feedback-and-process-control,Measured color weight is compared with a preset condition to regulate the dispensed quantity.,,"ปริมาณสีจะถูกควบคุม
+ด้วย โหลดเซลล์ โดยจะท าการชั่งน ้าหนักทีละสีแล้วท าการเทียบกับเงื่อนไขที่ตั้งไว้",3
+t1543,triz,23,"The sensed weight is fed back against a preset condition to control color quantity, directly matching threshold feedback.",Use load-cell weight measurements and compare them with programmed thresholds while dispensing each color.,"โดยปริมาณสีจะถูกควบคุม
+ด้วย โหลดเซลล์ โดยจะท าการชั่งน ้าหนักทีละสีแล้วท าการเทียบกับเงื่อนไขที่ตั้งไว้",3
+t1543,triz,28,"Electronic sensing and actuation replace manual measurement and dispensing, matching mechanics substitution.",Replace manual color weighing with an electronic load cell linked to microcontroller-controlled solenoid valves.,"In the case study, load cell was used in weighing the colors for mixing, which is more 
+accurate than by hand.",3
+t1544,topics,machine-tools-maintenance,"The thesis centers on corrective repair, maintenance, and operational rehabilitation of a three-head drilling machine.",,การปรับปรุงเครื่องเจาะแนวดิ่ง 3 หัวเป็นการซ่อมแซมและบ ารุงรักษาเครื่องเจาะแนวดิ่ง,3
+t1544,methods,maintenance-reliability-and-quality,"The work inspects damaged components, performs corrective repair and replacement, and establishes a maintenance schedule to restore equipment availability.",,1.2.2 เพื่อจัดตารางการบ ารุงรักษาเครื่องเจาะแนวดิ่ง 3 หัว,3
+t1544,methods,machining-cutting-and-tooling,The restored machine is physically tested through drilling trials with multiple drill types and sizes on prepared wooden workpieces.,,ดอกสว่านเจาะไม้ ดอกเจาะน าศูนย์ ดอกเจาะใบพาย สามารถเจาะชิ้นงานทดสอบได้อย่างมีประสิทธิภาพ,3
+t1544,triz,8,"The selected springs provide a compensating force that balances the moving pedal and drill-head assembly, matching the anti-weight principle.",Select three low-stiffness springs to balance the pedal and drill chucks during drilling.,ใช้สปริงที่มีค่า K ของสปริงอ่อนเพื่อให้แท่นเหยียบกับหัวจับดอกสว่านมีความสมดุลขณะท าการเจาะชิ้นงานจ านวน 3 เส้น,3
+t1544,triz,10,"The fence and clamp pre-position and secure the workpiece before machining, matching preliminary action through advance fixture preparation.",Add a newly constructed fence and position and clamp the workpiece against it before drilling.,ก่อนท าการทดสอบ ผู้ปฏิบัติงานต้องน าชิ้นงานทดสอบมาวางให้ชิดกับขอบรั้ว  จากนั้นใช้แคล้มหนีบกับชิ้นงานทดสอบเพื่อป้องกันชิ้นงานทดสอบขยับเขยือน,3

@@ -1,0 +1,7 @@
+{
+  "at": "2026-10-30T21:31:41+07:00",
+  "model": "claude-sonnet-5-5",
+  "phase_prompt": "p4",
+  "codebook_sha256": "e84246235ecf73d68fb61e69b1312c6537e9842b92d9cfe38e507333a13ac11d",
+  "n_ids": 50
+}

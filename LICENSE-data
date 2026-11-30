@@ -1,0 +1,20 @@
+Data and text licence
+
+Copyright (c) 2026 Sageemas Na Wichian and Tanapol Kosolwattana
+
+Everything in this repository except the code in scripts/ (prompts, JSON schemas, codebook, TRIZ reference text,
+data, model outputs, run logs, reliability and results pages, figures, README) is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+    Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the material for any purpose, including commercially, as long as you give appropriate
+credit (cite the paper in CITATION.cff), provide a link to the licence, and indicate if changes were made.
+
+Exception: the short verbatim quotes from the theses (the `evidence` fields in data/labels.csv, data/model_outputs/
+and reliability/expert_review/key_v2.csv, and the Thai thesis titles) remain
+the work of the thesis authors. They are included as brief excerpts for traceability of the labels and are not
+relicensed under CC BY 4.0. The thesis PDFs are not included; they can be requested from the KMUTNB library.
+
+The code in scripts/ is licensed under the MIT License (see LICENSE).

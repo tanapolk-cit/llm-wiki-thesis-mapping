@@ -1,0 +1,6 @@
+# Analysis scripts (scripts/*.py). Tested with Python 3.10.0.
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.7
+# The labelling-side scripts in scripts/labeling/ additionally used PyMuPDF 1.28.0, openpyxl 3.1.5, pdftotext
+# (poppler) and the Codex / Claude command-line tools; they are not needed to reproduce the results.
